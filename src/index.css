@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Modo oscuro por clase (toggle manual), no por preferencia del sistema. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Hace que los controles nativos (select, checkbox, scrollbar) sigan el tema. */
+html.dark {
+  color-scheme: dark;
+}
+
+/* Utilidades para el volteo 3D de la flashcard (no vienen por defecto en Tailwind) */
+.flip-perspective {
+  perspective: 1200px;
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+
+.flip-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.flip-face--back {
+  transform: rotateY(180deg);
+}

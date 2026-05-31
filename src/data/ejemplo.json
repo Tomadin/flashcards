@@ -1,0 +1,32 @@
+[
+  {
+    "materia": "Cardiología",
+    "tema": "Electrofisiología",
+    "pregunta": "¿Cuál es la frecuencia de descarga normal del nódulo sinusal?",
+    "respuesta": "Entre 60 y 100 latidos por minuto en reposo."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Farmacología",
+    "pregunta": "¿Qué fármaco es de primera elección en la taquicardia supraventricular paroxística estable?",
+    "respuesta": "Adenosina por vía intravenosa en bolo rápido."
+  },
+  {
+    "materia": "Neurología",
+    "tema": "Semiología",
+    "pregunta": "¿Qué evalúa la escala de Glasgow?",
+    "respuesta": "El nivel de conciencia mediante respuesta ocular, verbal y motora (rango 3-15)."
+  },
+  {
+    "materia": "Neurología",
+    "tema": "Patología vascular",
+    "pregunta": "¿Cuál es la ventana terapéutica para la trombólisis con rtPA en el ACV isquémico?",
+    "respuesta": "Hasta 4,5 horas desde el inicio de los síntomas."
+  },
+  {
+    "materia": "Infectología",
+    "tema": "Antibióticos",
+    "pregunta": "¿Cuál es el mecanismo de acción de los betalactámicos?",
+    "respuesta": "Inhiben la síntesis de la pared celular bacteriana al unirse a las PBP (proteínas fijadoras de penicilina)."
+  }
+]

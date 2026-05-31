@@ -1,0 +1,3044 @@
+[
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Cuál es la lesión elemental sobreelevada, sólida, menor de 1 cm y de resolución sin cicatriz?",
+    "respuesta": "La pápula."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Cómo se denomina la lesión elemental sobreelevada, edematosa, evanescente (dura minutos a horas) y migratoria característica de la urticaria?",
+    "respuesta": "El habón (roncha)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión elemental sobreelevada, de contenido purulento, es típica del acné inflamatorio?",
+    "respuesta": "La pústula."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "Diferencie vesícula de ampolla.",
+    "respuesta": "Ambas son cavidades de contenido líquido; la vesícula mide menos de 0,5 cm y la ampolla (flictena) más de 0,5 cm."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión elemental es una sobreelevación sólida, mayor de 1 cm, palpable en planos profundos (dermis/hipodermis)?",
+    "respuesta": "El nódulo."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Cómo se llama la lesión elemental plana, circunscrita, solo de cambio de color, sin relieve?",
+    "respuesta": "La mácula."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión elemental sobreelevada, en meseta, mayor de 1 cm, resulta de la confluencia de pápulas?",
+    "respuesta": "La placa."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión secundaria corresponde al desprendimiento de láminas de estrato córneo?",
+    "respuesta": "La escama."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión secundaria se forma por desecación de suero, sangre o pus sobre la piel?",
+    "respuesta": "La costra."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina acantosis.",
+    "respuesta": "Engrosamiento del estrato espinoso de la epidermis."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina hiperqueratosis.",
+    "respuesta": "Engrosamiento del estrato córneo."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina paraqueratosis.",
+    "respuesta": "Persistencia de núcleos en las células del estrato córneo (queratinización anómala)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina acantólisis.",
+    "respuesta": "Pérdida de cohesión entre queratinocitos por ruptura de los desmosomas (típica del pénfigo)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina espongiosis.",
+    "respuesta": "Edema intercelular epidérmico, característico de los eccemas."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Cuál es la célula y el mediador principal en la patogenia de la urticaria?",
+    "respuesta": "El mastocito, que libera histamina."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Cuál es el mecanismo fisiopatológico de la lesión urticariana?",
+    "respuesta": "Edema de la dermis por acción de la histamina (vasodilatación y aumento de la permeabilidad)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Cuál es la lesión elemental de la urticaria?",
+    "respuesta": "El habón (y eventualmente pápulas)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "Niño con lesiones eritemato-edematosas pruriginosas que migran y desaparecen sin dejar cicatriz, aparecen al comer maní. ¿Diagnóstico?",
+    "respuesta": "Urticaria aguda (de mecanismo alérgico/IgE mediado)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Cuál es el tratamiento de primera línea de la urticaria aguda?",
+    "respuesta": "Antihistamínicos H1 de segunda generación (cetirizina, loratadina)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Por qué la mupirocina NO sirve para aliviar el prurito de la urticaria?",
+    "respuesta": "Porque es un antibiótico tópico, sin acción antihistamínica."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eccema/Dermatitis",
+    "pregunta": "¿Qué prueba complementaria se usa para confirmar una dermatitis de contacto alérgica (ej. al níquel)?",
+    "respuesta": "El test del parche (patch test)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eccema/Dermatitis",
+    "pregunta": "¿Qué prueba se utiliza para estudiar hipersensibilidad inmediata (IgE) frente a alérgenos?",
+    "respuesta": "El prick test (prueba de punción cutánea)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eccema/Dermatitis",
+    "pregunta": "¿Cuál es el hallazgo histológico característico del eccema agudo?",
+    "respuesta": "La espongiosis (edema intercelular) con vesículas espongióticas."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eccema/Dermatitis",
+    "pregunta": "¿Qué tipo de hipersensibilidad media la dermatitis de contacto alérgica?",
+    "respuesta": "Hipersensibilidad tipo IV (retardada, mediada por linfocitos T)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Cuál es la lesión elemental típica de la psoriasis en placas?",
+    "respuesta": "Placa eritematoescamosa con escama gruesa, nacarada y adherente."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿A qué corresponde histológicamente la escama de la psoriasis?",
+    "respuesta": "A hiperqueratosis con paraqueratosis."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Cuál es el mecanismo fisiopatológico de la psoriasis?",
+    "respuesta": "Alteración en la cinética y diferenciación del queratinocito (hiperproliferación epidérmica), de base inmunológica (Th1/Th17)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿A qué se debe el eritema de la placa psoriásica?",
+    "respuesta": "A la vasodilatación de los capilares de las papilas dérmicas."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Qué maniobra semiológica completa el examen de una placa psoriásica?",
+    "respuesta": "El raspado metódico de Brocq."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Cómo se llama el fenómeno por el cual aparecen lesiones psoriásicas en zonas de traumatismo?",
+    "respuesta": "Fenómeno isomórfico de Koebner."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "Para reducir la escama de la psoriasis, ¿qué grupo de fármacos tópicos se utiliza?",
+    "respuesta": "Los queratolíticos (p. ej. ácido salicílico, urea)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "Para reducir el eritema/inflamación de la psoriasis, ¿qué fármaco tópico se utiliza?",
+    "respuesta": "Los corticoides tópicos."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "Paciente con síndrome metabólico y placas eritematoescamosas en codos, rodillas y región sacra. ¿Diagnóstico más probable?",
+    "respuesta": "Psoriasis vulgar (en placas)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Herpes simple",
+    "pregunta": "¿Qué hallazgo citológico confirma una infección herpética en el citodiagnóstico de Tzanck?",
+    "respuesta": "Células gigantes multinucleadas con inclusiones virales."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Herpes simple",
+    "pregunta": "Niño con racimo de vesículas en borde bermellón del labio, prurito y ardor, con adenopatía cervical homolateral. ¿Diagnóstico?",
+    "respuesta": "Herpes simple labial (recurrente)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Herpes simple",
+    "pregunta": "¿Cuál es el tratamiento tópico de elección del herpes simple?",
+    "respuesta": "Aciclovir tópico (antiviral), para acortar la evolución."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Herpes zóster",
+    "pregunta": "¿Cuál es la distribución característica de las lesiones del herpes zóster?",
+    "respuesta": "Vesículas agrupadas con distribución metamérica (en un dermatoma), unilateral."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "¿Cuáles son los pilares fisiopatológicos del acné?",
+    "respuesta": "Taponamiento folicular (hiperqueratosis), hiperfunción sebácea y proliferación de Cutibacterium (Propionibacterium) acnes, con inflamación."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "¿Cuál es la lesión elemental del acné inflamatorio?",
+    "respuesta": "La pústula."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "¿Cuál es la lesión no inflamatoria inicial del acné?",
+    "respuesta": "El comedón (abierto o cerrado)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "Mencione tres efectos adversos severos de los retinoides sistémicos (isotretinoína).",
+    "respuesta": "Teratogenicidad, hepatotoxicidad e hipertrigliceridemia/hipercolesterolemia (y sequedad mucocutánea)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "¿La leucemia es un efecto adverso de los retinoides sistémicos?",
+    "respuesta": "No; es un distractor clásico. Los retinoides NO causan leucemia."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "¿Cuál es la vía molecular alterada en el carcinoma basocelular?",
+    "respuesta": "La vía Sonic-Hedgehog (mutación de PTCH)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "¿De qué célula deriva el carcinoma basocelular?",
+    "respuesta": "De las células pluripotenciales de la capa basal de la epidermis / vaina radicular externa del folículo."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "¿Cuál es el comportamiento biológico del carcinoma basocelular?",
+    "respuesta": "Tumor maligno de invasión local y crecimiento lento, que casi nunca metastatiza."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "Lesión en mejilla con borde perlado, telangiectasias en superficie y costra central que sangra con traumatismos mínimos. ¿Diagnóstico?",
+    "respuesta": "Carcinoma basocelular."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "¿Cuál es la descripción histopatológica del carcinoma basocelular?",
+    "respuesta": "Nidos de células basaloides en empalizada periférica con pseudo-retracción del estroma/colágeno."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma espinocelular",
+    "pregunta": "¿Cuál es la descripción histopatológica del carcinoma espinocelular?",
+    "respuesta": "Células que infiltran la dermis con mitosis, anaplasia, disqueratosis y perlas córneas."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma espinocelular",
+    "pregunta": "Lesión cutánea sobre una cicatriz de quemadura crónica. ¿Qué neoplasia se debe sospechar?",
+    "respuesta": "Carcinoma espinocelular (úlcera de Marjolin)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma espinocelular",
+    "pregunta": "¿Cuál es la lesión precursora más frecuente del carcinoma espinocelular?",
+    "respuesta": "La queratosis actínica."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma espinocelular",
+    "pregunta": "¿De qué célula deriva el carcinoma espinocelular?",
+    "respuesta": "Del queratinocito de la capa espinosa de la epidermis."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Cuál es la descripción histopatológica del melanoma?",
+    "respuesta": "Melanocitos atípicos con núcleos hipercromáticos que comprometen epidermis y dermis."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Qué índice histológico es el principal factor pronóstico del melanoma?",
+    "respuesta": "El índice de Breslow (espesor tumoral en mm)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Qué regla clínica orienta a malignidad de una lesión pigmentada?",
+    "respuesta": "La regla del ABCDE: Asimetría, Bordes irregulares, Color heterogéneo, Diámetro >6 mm, Evolución."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Qué mutación está frecuentemente implicada en el melanoma?",
+    "respuesta": "La mutación del gen BRAF (V600E)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "Lesión pigmentada que cambió de forma, color y creció hasta 1,2 cm, con prurito y sangrado. ¿Diagnóstico?",
+    "respuesta": "Melanoma."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eritema multiforme",
+    "pregunta": "¿Qué dermatosis se caracteriza por lesiones 'en diana', 'en escarapela' o 'en blanco de tiro'?",
+    "respuesta": "El eritema multiforme (polimorfo)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eritema multiforme",
+    "pregunta": "¿Cuáles son los desencadenantes más frecuentes del eritema multiforme?",
+    "respuesta": "Infecciones (sobre todo herpes simple) y fármacos."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Pénfigo/Penfigoide",
+    "pregunta": "¿Contra qué proteína se dirigen los autoanticuerpos en el pénfigo vulgar?",
+    "respuesta": "Contra las desmogleínas 3 (y 1), proteínas desmosómicas."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Pénfigo/Penfigoide",
+    "pregunta": "¿Qué signo clínico es positivo en el pénfigo vulgar?",
+    "respuesta": "El signo de Nikolsky (despegamiento epidérmico al presionar)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Pénfigo/Penfigoide",
+    "pregunta": "¿Dónde se ubica la ampolla en el pénfigo vulgar y en el penfigoide ampollar?",
+    "respuesta": "Pénfigo vulgar: intraepidérmica (acantolítica); penfigoide: subepidérmica."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Pénfigo/Penfigoide",
+    "pregunta": "¿Cuál de los dos, pénfigo o penfigoide, tiene Nikolsky negativo y mejor pronóstico?",
+    "respuesta": "El penfigoide ampollar (autoanticuerpos contra hemidesmosoma, BP180/BP230)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Dermatitis herpetiforme",
+    "pregunta": "La dermatitis herpetiforme (enfermedad de Dühring) es marcador cutáneo de ¿qué enfermedad?",
+    "respuesta": "De la enfermedad celíaca."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Dermatitis herpetiforme",
+    "pregunta": "¿Cuál es el depósito inmunológico característico de la dermatitis herpetiforme?",
+    "respuesta": "Depósitos granulares de IgA en las papilas dérmicas."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Fototipos",
+    "pregunta": "¿Qué fototipos tienen mayor riesgo de cáncer cutáneo por exposición solar?",
+    "respuesta": "Los fototipos bajos (I y II), de piel clara que se quema con facilidad."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Farmacología tópica",
+    "pregunta": "¿Cuál es la indicación de la mupirocina tópica?",
+    "respuesta": "Antibiótico tópico para infecciones bacterianas (p. ej. impétigo)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Farmacología tópica",
+    "pregunta": "¿Qué clase de fármaco es el clobetasol?",
+    "respuesta": "Un corticoide tópico de muy alta potencia."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Infecciones micóticas",
+    "pregunta": "¿Qué estudio confirma una dermatofitosis (tiña)?",
+    "respuesta": "El examen micológico directo (KOH) y el cultivo."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué es un tubérculo como lesión elemental?",
+    "respuesta": "Una lesión sólida, dérmica, circunscrita, que al resolverse deja cicatriz (a diferencia de la pápula)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Qué signo de alarma transforma una urticaria en emergencia (anafilaxia)?",
+    "respuesta": "El compromiso respiratorio (angioedema laríngeo/broncoespasmo) o cardiovascular (hipotensión)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "Además de la piel, ¿qué compromiso sistémico puede tener la psoriasis?",
+    "respuesta": "La artritis psoriásica (y asociación con síndrome metabólico)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina disqueratosis.",
+    "respuesta": "Queratinización anómala de células individuales por debajo del estrato córneo."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología básica",
+    "pregunta": "Defina papilomatosis.",
+    "respuesta": "Elongación e irregularidad de las papilas dérmicas, con relieve ondulado de la epidermis."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Verrugas/HPV",
+    "pregunta": "¿Qué célula es característica de la infección por HPV en la histología?",
+    "respuesta": "El coilocito (queratinocito con halo perinuclear)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "¿Cuál es la lesión elemental que motiva la consulta en un basocelular nodular?",
+    "respuesta": "El nódulo (perlado, con telangiectasias)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "¿Qué microorganismo es el principal implicado en el acné inflamatorio?",
+    "respuesta": "Cutibacterium acnes (antes Propionibacterium acnes)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Quemaduras",
+    "pregunta": "¿Qué caracteriza a una quemadura de segundo grado superficial?",
+    "respuesta": "Flictenas (ampollas), dolor intenso y compromiso de epidermis y dermis superficial."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eccema/Dermatitis",
+    "pregunta": "Mujer que no tolera broches metálicos en sus jeans. ¿Diagnóstico y prueba?",
+    "respuesta": "Dermatitis de contacto alérgica al níquel; se confirma con patch test."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Qué método no invasivo se usa para evaluar lesiones pigmentadas sospechosas?",
+    "respuesta": "La dermatoscopia (digital)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Cuánto tiempo debe persistir para considerarse urticaria crónica?",
+    "respuesta": "Más de 6 semanas de evolución."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión elemental líquida y purulenta diferencia al acné de una vesícula clara?",
+    "respuesta": "La pústula (contenido purulento)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Qué tres signos secuenciales aparecen al raspado de Brocq en psoriasis?",
+    "respuesta": "Signo de la 'vela' (escama blanca), membrana de Duncan-Buckley y rocío hemorrágico de Auspitz."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma espinocelular",
+    "pregunta": "¿Qué factor de riesgo principal comparten basocelular y espinocelular?",
+    "respuesta": "La exposición solar crónica (radiación UV)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Cuál es la vía de diseminación más temida del melanoma?",
+    "respuesta": "La diseminación linfática y hematógena (alto potencial metastásico)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Dermatosis ampollares",
+    "pregunta": "¿Qué técnica diagnóstica diferencia pénfigo de penfigoide a nivel inmunológico?",
+    "respuesta": "La inmunofluorescencia directa (patrón intercelular 'en panal' vs. lineal en membrana basal)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Herpes",
+    "pregunta": "¿Qué adenopatía acompaña típicamente al herpes simple labial?",
+    "respuesta": "Adenomegalia regional (cervical/submandibular) homolateral, blanda y dolorosa."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Farmacología",
+    "pregunta": "¿Cuál es el tratamiento sistémico del acné severo nódulo-quístico?",
+    "respuesta": "Isotretinoína (retinoide oral), con control de embarazo y hepatograma/lípidos."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Qué fármaco sistémico clásico se usa en psoriasis moderada-grave y artritis psoriásica?",
+    "respuesta": "El metotrexato."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué diferencia a una placa de un nódulo?",
+    "respuesta": "La placa es una elevación en meseta (predomina superficie); el nódulo es sólido y profundo (predomina espesor)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eccema/Dermatitis",
+    "pregunta": "¿Cuál es la diferencia entre dermatitis de contacto irritativa y alérgica?",
+    "respuesta": "La irritativa es por daño directo (no inmune, cualquier persona); la alérgica es hipersensibilidad tipo IV (sensibilización previa)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Tumores cutáneos",
+    "pregunta": "¿Cuál es el cáncer de piel más frecuente y cuál el más letal?",
+    "respuesta": "El más frecuente es el carcinoma basocelular; el más letal es el melanoma."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Urticaria",
+    "pregunta": "¿Qué tipo de hipersensibilidad media la urticaria alérgica aguda?",
+    "respuesta": "Hipersensibilidad tipo I (mediada por IgE)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Acné",
+    "pregunta": "¿Por qué los retinoides están contraindicados en el embarazo?",
+    "respuesta": "Por su potente efecto teratogénico."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Histopatología",
+    "pregunta": "¿Qué hallazgo histológico define al pénfigo y lo diferencia del penfigoide?",
+    "respuesta": "La acantólisis (ampolla intraepidérmica); el penfigoide no presenta acantólisis."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Carcinoma basocelular",
+    "pregunta": "¿La queratosis seborreica es lesión precursora del basocelular?",
+    "respuesta": "No; la queratosis seborreica es una lesión benigna que no maligniza (distractor frecuente)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Melanoma",
+    "pregunta": "¿Qué localización del melanoma es más frecuente en hombres y cuál en mujeres?",
+    "respuesta": "En hombres el tronco; en mujeres los miembros inferiores."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Eritema multiforme",
+    "pregunta": "¿Qué forma grave del espectro cursa con desprendimiento epidérmico extenso y compromiso mucoso?",
+    "respuesta": "El síndrome de Stevens-Johnson / necrólisis epidérmica tóxica."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Lesiones elementales",
+    "pregunta": "¿Qué lesión elemental es evanescente y NO deja cicatriz, dato clave para diferenciar urticaria de vasculitis?",
+    "respuesta": "El habón (en la urticaria-vasculitis las lesiones duran >24 h y dejan pigmentación)."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Psoriasis",
+    "pregunta": "¿Qué citoquinas son blanco de los biológicos en psoriasis?",
+    "respuesta": "TNF-alfa, IL-17 e IL-23."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Infecciones virales",
+    "pregunta": "¿Qué virus causa el herpes zóster?",
+    "respuesta": "La reactivación del virus varicela-zóster (VVZ) latente en el ganglio sensitivo."
+  },
+  {
+    "materia": "Dermatología",
+    "tema": "Tumores anexiales",
+    "pregunta": "¿Qué relación tiene la exposición a arsénico con el cáncer cutáneo?",
+    "respuesta": "Predispone a carcinomas (basocelulares y espinocelulares) múltiples."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "¿Qué citoquina y qué órgano son responsables de la síntesis de la proteína C reactiva (PCR)?",
+    "respuesta": "La IL-6 actúa sobre el hepatocito, que produce la PCR."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "¿Cuál es un reactante de fase aguda 'negativo' (disminuye en la inflamación)?",
+    "respuesta": "La transferrina (también la albúmina)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "¿Qué mide la velocidad de sedimentación globular (VSG)?",
+    "respuesta": "Es un medidor indirecto del aumento de proteínas plasmáticas de fase aguda (sobre todo fibrinógeno)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "¿La VSG es indicador específico de infección?",
+    "respuesta": "No; es inespecífica y se altera por número/tamaño de glóbulos rojos y por proteínas plasmáticas."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "Mencione dos reactantes de fase aguda positivos además de PCR y VSG.",
+    "respuesta": "Ferritina y fibrinógeno (también la proteína amiloide sérica)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Qué anticuerpo es el más específico de la artritis reumatoidea?",
+    "respuesta": "El anticuerpo anti-péptido citrulinado cíclico (anti-CCP)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Qué alelos HLA confieren susceptibilidad a la artritis reumatoidea?",
+    "respuesta": "HLA-DR4 y DR1 (clase II) — concepto de 'epítopo compartido'."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Cuál es la lesión anatomopatológica articular característica de la AR?",
+    "respuesta": "El pannus: membrana sinovial engrosada por proliferación de sinoviocitos, edema e infiltrado linfoplasmocitario, que invade y destruye cartílago y hueso."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Qué patrón de compromiso articular tiene la AR?",
+    "respuesta": "Poliartritis simétrica de pequeñas articulaciones (MCF e IFP), con rigidez matinal prolongada."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Cómo es el nódulo reumatoideo en la histología?",
+    "respuesta": "Área central de necrosis fibrinoide rodeada de macrófagos en empalizada y fibrosis."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué marcador genético se asocia a las espondiloartropatías seronegativas?",
+    "respuesta": "El antígeno HLA-B27."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué significa que una poliartritis sea 'seronegativa'?",
+    "respuesta": "Que el factor reumatoideo y el anti-CCP son negativos."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "Albañil con lumbalgia nocturna, dolor glúteo, artritis de IFD, dactilitis y dolor del tendón de Aquiles, con psoriasis. ¿Diagnóstico?",
+    "respuesta": "Artritis psoriásica (espondiloartropatía seronegativa)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué imagen radiológica es típica de la artritis psoriásica en los dedos?",
+    "respuesta": "Las erosiones 'en punta de lápiz' (pencil-in-cup)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué es la entesitis y en qué grupo de enfermedades es característica?",
+    "respuesta": "Inflamación de la inserción de tendones/ligamentos en el hueso; típica de las espondiloartropatías (p. ej. talalgia aquílea)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondilitis anquilosante",
+    "pregunta": "Varón joven con lumbalgia inflamatoria y sacroileítis bilateral en RMN. ¿Diagnóstico?",
+    "respuesta": "Espondilitis anquilosante."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondilitis anquilosante",
+    "pregunta": "¿Qué manifestación extraarticular es frecuente en la espondilitis anquilosante?",
+    "respuesta": "La uveítis anterior (iridociclitis)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondilitis anquilosante",
+    "pregunta": "¿Qué imagen radiológica avanzada caracteriza a la columna en la espondilitis anquilosante?",
+    "respuesta": "La columna 'en caña de bambú' por sindesmofitos."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿A qué se refiere el 'epítopo compartido' en las espondiloartropatías?",
+    "respuesta": "A una secuencia de aminoácidos en el bolsillo de unión al péptido del HLA-B27 (clase I) asociada a la enfermedad."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿Cuáles son los hallazgos anatomopatológicos/radiológicos de la artrosis?",
+    "respuesta": "Esclerosis del hueso subcondral, osteofitos y quistes (geodas) óseos, con pérdida del cartílago hialino."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿Cuál es el mecanismo del pinzamiento del espacio articular en la artrosis?",
+    "respuesta": "La pérdida (destrucción) del cartílago hialino articular."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "Andinista de 60 años con gonalgia bilateral, sin rigidez matinal, RX con osteofitos y esclerosis subcondral, laboratorio inflamatorio normal. ¿Diagnóstico?",
+    "respuesta": "Artrosis (osteoartritis)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿Cómo se llaman los nódulos de las articulaciones interfalángicas distales en la artrosis?",
+    "respuesta": "Nódulos de Heberden (los de las IFP son nódulos de Bouchard)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿Qué eventos enzimáticos median la degradación del cartílago en la artrosis?",
+    "respuesta": "Activación de metaloproteasas (colagenasa, estromelisina) que degradan la matriz; disminuye la síntesis de proteoglicanos y colágeno tipo II."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Líquido sinovial",
+    "pregunta": "¿Cómo es el líquido sinovial en la artrosis (no inflamatorio)?",
+    "respuesta": "Glucosa normal, recuento leucocitario bajo (200-2000/mm3), sin cristales."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Líquido sinovial",
+    "pregunta": "¿Qué recuento leucocitario en líquido sinovial orienta a artritis inflamatoria?",
+    "respuesta": "Entre 2000 y 20.000-50.000 leucocitos/mm3."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Líquido sinovial",
+    "pregunta": "¿Qué características del líquido sinovial sugieren artritis séptica?",
+    "respuesta": "Recuento >50.000 GB/mm3 con predominio de neutrófilos, glucosa disminuida y cultivo positivo."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis séptica",
+    "pregunta": "Paciente con fiebre y empeoramiento del derrame articular 5 días tras una punción de rodilla. ¿Conducta?",
+    "respuesta": "Punción y análisis del líquido articular para diagnóstico etiológico y tratamiento dirigido (no tratar a ciegas)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis séptica",
+    "pregunta": "¿Cuál es el germen más frecuente de artritis séptica en adultos?",
+    "respuesta": "Staphylococcus aureus (también S. epidermidis en artritis post-procedimiento)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis séptica",
+    "pregunta": "¿Qué germen causa artritis séptica en adultos jóvenes sexualmente activos?",
+    "respuesta": "Neisseria gonorrhoeae."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Qué cristal precipita en la gota y qué birrefringencia tiene?",
+    "respuesta": "Urato monosódico, con birrefringencia negativa (fuerte) bajo luz polarizada."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Qué cristal precipita en la pseudogota (condrocalcinosis)?",
+    "respuesta": "Pirofosfato cálcico, con birrefringencia positiva (débil)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "Mencione un factor desencadenante de gota aguda.",
+    "respuesta": "El consumo de diuréticos tiazídicos (también alcohol, ayuno, carnes/purinas)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Por qué los uratos precipitan más en las articulaciones?",
+    "respuesta": "Porque son menos solubles a baja temperatura y el líquido articular se sobresatura más fácilmente que el plasma."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Cómo se genera la inflamación en la gota?",
+    "respuesta": "Los cristales son fagocitados por monocitos y neutrófilos que activan el inflamasoma (NO por anticuerpos); es una respuesta inflamatoria, no humoral específica."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Qué fármaco reduce la uricemia inhibiendo la síntesis de ácido úrico?",
+    "respuesta": "El alopurinol (inhibidor de la xantina oxidasa)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Qué fármaco se usa en la crisis aguda de gota y cuál es uricosúrico?",
+    "respuesta": "En la crisis: colchicina o AINEs; uricosúricos: probenecid, benzobromarona."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "¿Qué prueba confirma el origen autoinmune de una anemia hemolítica (p. ej. en LES)?",
+    "respuesta": "El test de Coombs directo positivo."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "¿Qué anticuerpo es más específico del LES?",
+    "respuesta": "El anti-DNA de doble cadena (anti-dsDNA) y el anti-Sm."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "Mujer con LES, anemia hemolítica y aborto, con TTPK prolongado que NO corrige con plasma normal. ¿Diagnóstico?",
+    "respuesta": "Síndrome antifosfolípido (anticoagulante lúpico)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "¿Por qué el TTPK del síndrome antifosfolípido no corrige con plasma normal?",
+    "respuesta": "Porque hay un inhibidor (anticuerpo), no un déficit de factor (que sí corregiría)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué valor de T-score define osteoporosis en la densitometría?",
+    "respuesta": "Un T-score igual o menor a −2,5 desviaciones estándar."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué rango de T-score define osteopenia?",
+    "respuesta": "Entre −1 y −2,5 desviaciones estándar."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "DMO con T-score −2,9 en columna y −2,2 en cuello femoral. ¿Interpretación?",
+    "respuesta": "Osteoporosis en columna y osteopenia en cadera."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué efecto tiene la deprivación de estrógenos sobre el hueso?",
+    "respuesta": "Aumento de la resorción osteoclástica con pérdida de masa ósea."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Cómo está la bioquímica del calcio/fósforo en la osteoporosis típica?",
+    "respuesta": "Calcemia y fosfatemia normales (la osteoporosis es cuantitativa, con hueso de composición normal)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "Mencione factores de riesgo de osteoporosis secundaria.",
+    "respuesta": "Corticoterapia crónica, menopausia precoz, tabaquismo, inmovilización, hipertiroidismo."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué tipo de fractura por fragilidad es característica de osteoporosis?",
+    "respuesta": "Fracturas vertebrales, de cadera (cuello femoral) y de muñeca (radio distal/Colles) con trauma leve."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Cuál es el grupo farmacológico de primera línea en osteoporosis?",
+    "respuesta": "Los bisfosfonatos (inhiben la resorción osteoclástica)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AINEs",
+    "pregunta": "¿Sobre qué enzima actúan los AINEs como el naproxeno?",
+    "respuesta": "Sobre la ciclooxigenasa (COX), inhibiendo la síntesis de prostaglandinas."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AINEs",
+    "pregunta": "¿Cuál es el mecanismo del daño gástrico por AINEs?",
+    "respuesta": "Disminución de prostaglandinas vasodilatadoras (PGE2), con menor flujo y menor producción de moco gástrico protector."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AINEs",
+    "pregunta": "¿La administración parenteral de AINEs evita la gastropatía?",
+    "respuesta": "No; el efecto es sistémico (inhibición de COX-1), no local, por lo que la vía parenteral no la previene."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Corticoides",
+    "pregunta": "¿Qué efecto adverso óseo tienen los corticoides sistémicos crónicos?",
+    "respuesta": "Osteoporosis (y necrosis avascular)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Metotrexato",
+    "pregunta": "¿Cuál es el mecanismo de acción del metotrexato?",
+    "respuesta": "Inhibición de la dihidrofolato reductasa, bloqueando la síntesis de DNA/RNA (antifolato)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Metotrexato",
+    "pregunta": "¿Qué órgano se debe controlar principalmente durante el tratamiento con metotrexato?",
+    "respuesta": "El hígado (hepatotoxicidad); también hemograma y función pulmonar/renal."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Anemia de enfermedad crónica",
+    "pregunta": "¿Por qué los pacientes con artritis crónica desarrollan anemia?",
+    "respuesta": "Anemia de enfermedad crónica/inflamación: la IL-6 aumenta la hepcidina, que secuestra el hierro en macrófagos."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Vasculitis",
+    "pregunta": "¿Qué hallazgo histológico define una vasculitis leucocitoclástica?",
+    "respuesta": "Daño microvascular por inmunocomplejos con necrosis fibrinoide y polvo nuclear (leucocitoclasia)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reactiva",
+    "pregunta": "¿Qué tríada caracteriza a la artritis reactiva (síndrome de Reiter)?",
+    "respuesta": "Artritis, uretritis y conjuntivitis, tras infección genitourinaria o entérica."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis psoriásica",
+    "pregunta": "Paciente con psoriasis, dolor aquíleo y artritis de IFD, con FR y CCP negativos. ¿Qué fármaco de base se indica?",
+    "respuesta": "Metotrexato (15 mg/semana)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Líquido sinovial",
+    "pregunta": "¿Qué es la hemartrosis y en qué contexto aparece?",
+    "respuesta": "Sangre en la articulación; en traumatismos o coagulopatías (p. ej. hemofilia)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿Qué diferencia el dolor de la artrosis del de la artritis inflamatoria?",
+    "respuesta": "El dolor artrósico es mecánico (mejora con reposo, empeora con uso) sin rigidez matinal prolongada (<30 min)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué enfermedad intestinal se asocia a espondiloartropatía?",
+    "respuesta": "La enfermedad inflamatoria intestinal (enteropática)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AR",
+    "pregunta": "¿Qué deformidades de la mano son típicas de la AR avanzada?",
+    "respuesta": "Desviación cubital, dedos en cuello de cisne y en ojal (boutonnière)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "¿Qué reactante de fase aguda se eleva y desciende más rápidamente, útil para monitorizar?",
+    "respuesta": "La PCR (vida media corta, respuesta rápida)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Cómo se llama el depósito tofáceo de uratos en tejidos blandos?",
+    "respuesta": "El tofo gotoso."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Con qué población de referencia se compara el T-score?",
+    "respuesta": "Con el pico de masa ósea de adultos jóvenes sanos del mismo sexo."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué es el Z-score y cuándo se usa?",
+    "respuesta": "Compara la DMO con población de la misma edad y sexo; se usa en jóvenes y premenopáusicas."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteomalacia",
+    "pregunta": "¿Qué diferencia a la osteomalacia de la osteoporosis?",
+    "respuesta": "En la osteomalacia hay defecto de mineralización (osteoide no mineralizado) por déficit de vitamina D; en osteoporosis el hueso es normal pero escaso."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "¿Qué anticuerpo es muy sensible pero poco específico para LES (cribado)?",
+    "respuesta": "Los anticuerpos antinucleares (FAN/ANA)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Fibromialgia",
+    "pregunta": "¿Qué caracteriza a la fibromialgia frente a las artritis inflamatorias?",
+    "respuesta": "Dolor musculoesquelético generalizado con puntos sensibles, sin inflamación ni reactantes de fase aguda elevados."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Qué articulaciones respeta característicamente la AR (a diferencia de la artrosis)?",
+    "respuesta": "Las interfalángicas distales (la AR afecta MCF e IFP; la artrosis y la psoriásica sí afectan IFD)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes de fase aguda",
+    "pregunta": "¿Qué citoquinas estimulan la respuesta de fase aguda hepática?",
+    "respuesta": "Principalmente IL-6, IL-1 y TNF-alfa."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿En qué articulación debuta clásicamente la gota aguda?",
+    "respuesta": "En la primera metatarsofalángica (podagra)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Polimialgia reumática",
+    "pregunta": "¿Con qué vasculitis se asocia la polimialgia reumática?",
+    "respuesta": "Con la arteritis de células gigantes (de la temporal)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis séptica",
+    "pregunta": "¿Por qué la artritis séptica es una urgencia reumatológica?",
+    "respuesta": "Porque destruye el cartílago articular rápidamente; requiere drenaje y antibióticos precoces."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué patrón axial sigue la espondilitis anquilosante?",
+    "respuesta": "Ascendente, comenzando por las sacroilíacas y progresando por la columna."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué marcadores bioquímicos indican aumento de la resorción ósea?",
+    "respuesta": "Marcadores como el telopéptido C-terminal (CTX) y la hidroxiprolina; clínicamente, hipercalciuria."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿La artrosis cursa con reactantes de fase aguda elevados?",
+    "respuesta": "No; típicamente VSG, PCR, FR y ANA son normales/negativos."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AINEs",
+    "pregunta": "¿Qué ventaja gastrointestinal ofrecen los inhibidores selectivos de COX-2?",
+    "respuesta": "Menor toxicidad gástrica (respetan COX-1 mucosa), a costa de mayor riesgo cardiovascular."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Esclerodermia",
+    "pregunta": "¿Qué anticuerpo se asocia a la esclerodermia difusa?",
+    "respuesta": "El anti-Scl-70 (antitopoisomerasa I)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "¿Qué hallazgo cutáneo es característico del LES?",
+    "respuesta": "El eritema malar 'en alas de mariposa' fotosensible."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Cristales",
+    "pregunta": "¿Cómo se diferencian gota y pseudogota por el cristal y la birrefringencia?",
+    "respuesta": "Gota: urato monosódico, birrefringencia negativa; pseudogota: pirofosfato cálcico, birrefringencia positiva."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reumatoidea",
+    "pregunta": "¿Qué citoquinas son blanco terapéutico en la AR?",
+    "respuesta": "TNF-alfa, IL-6 (y la coestimulación/linfocitos B)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Qué es la dactilitis?",
+    "respuesta": "Inflamación difusa de un dedo completo ('dedo en salchicha'), típica de espondiloartropatías."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué rol tiene el sistema RANK/RANKL/OPG en el hueso?",
+    "respuesta": "RANKL activa la resorción osteoclástica; la osteoprotegerina (OPG) la inhibe; el denosumab bloquea RANKL."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Cuándo se inicia el tratamiento hipouricemiante (alopurinol)?",
+    "respuesta": "Fuera de la crisis aguda (puede precipitar/prolongar el ataque si se inicia en agudo)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reactantes",
+    "pregunta": "¿Qué proteína plasmática determina principalmente la VSG?",
+    "respuesta": "El fibrinógeno (favorece el apilamiento de hematíes en pilas de monedas)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artritis reactiva",
+    "pregunta": "¿Qué marcador genético comparte la artritis reactiva con otras espondiloartropatías?",
+    "respuesta": "El HLA-B27."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Líquido sinovial",
+    "pregunta": "¿Qué dato del líquido sinovial sugiere artropatía por cristales?",
+    "respuesta": "La presencia de cristales birrefringentes bajo microscopía con luz polarizada."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AR",
+    "pregunta": "¿Cómo es la anemia típica de la artritis reumatoidea?",
+    "respuesta": "Anemia de enfermedad crónica: arregenerativa, normocítica y normocrómica."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Osteoporosis",
+    "pregunta": "¿Qué fractura vertebral produce pérdida de altura y cifosis en el anciano?",
+    "respuesta": "Las fracturas vertebrales por aplastamiento (acuñamiento)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondilitis",
+    "pregunta": "¿Qué examen de imagen detecta sacroileítis precoz antes que la radiografía?",
+    "respuesta": "La resonancia magnética nuclear (edema óseo)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Gota",
+    "pregunta": "¿Cómo está la uricemia obligatoriamente durante un ataque agudo de gota?",
+    "respuesta": "Puede estar normal o incluso baja durante la crisis; la hiperuricemia es crónica, no necesariamente en el ataque."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Metotrexato",
+    "pregunta": "¿Qué se administra para reducir la toxicidad del metotrexato?",
+    "respuesta": "El ácido fólico (suplementación)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "AR",
+    "pregunta": "¿Qué patrón radiológico precoz tiene la AR?",
+    "respuesta": "Osteopenia yuxtaarticular, erosiones marginales y disminución del espacio articular."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Reumatología general",
+    "pregunta": "¿Qué define una poliartritis?",
+    "respuesta": "Compromiso inflamatorio de 5 o más articulaciones (la oligoartritis afecta 2-4)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Vasculitis",
+    "pregunta": "¿Qué anticuerpos se asocian a las vasculitis de pequeño vaso (granulomatosis)?",
+    "respuesta": "Los ANCA (anti-citoplasma de neutrófilo: c-ANCA/PR3 y p-ANCA/MPO)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Espondiloartropatías",
+    "pregunta": "¿Por qué se llaman 'seronegativas' las espondiloartropatías?",
+    "respuesta": "Porque cursan con factor reumatoideo negativo (a diferencia de la AR)."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "Artrosis",
+    "pregunta": "¿Qué factores de riesgo predisponen a la artrosis?",
+    "respuesta": "Edad, obesidad, sobreuso/trauma articular y factores genéticos."
+  },
+  {
+    "materia": "Reumatología",
+    "tema": "LES",
+    "pregunta": "¿Qué compromiso renal define la nefritis lúpica grave?",
+    "respuesta": "La glomerulonefritis proliferativa difusa (clase IV), con síndrome nefrítico/nefrótico."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Qué péptido se usa como marcador diagnóstico de insuficiencia cardíaca?",
+    "respuesta": "El péptido natriurético tipo B (BNP) y su fracción NT-proBNP."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Cuál es la secuencia fisiopatológica correcta de la insuficiencia cardíaca?",
+    "respuesta": "Agresión hemodinámica → hipertrofia adaptativa → disfunción ventricular izquierda → hipertrofia descompensada → aparición de síntomas."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Cuál es el mecanismo del edema de miembros inferiores en la IC?",
+    "respuesta": "Caída del gasto cardíaco → hipoperfusión renal → activación del SRAA → retención de sodio y agua, con aumento de la presión venosa central."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "Paciente con miocardiopatía dilatada, FEVI 28%, edema e insuficiencia tricuspídea. ¿Cómo están PCP, PSP y PVC?",
+    "respuesta": "Las tres aumentadas (congestión retrógrada izquierda y derecha)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Qué neurohormonas se activan de forma deletérea en la IC?",
+    "respuesta": "El sistema simpático (catecolaminas) y el sistema renina-angiotensina-aldosterona."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Qué enzima degrada los péptidos natriuréticos y es blanco terapéutico (sacubitrilo)?",
+    "respuesta": "La neprilisina (NEP)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IC con FEVI preservada",
+    "pregunta": "HTA con hipertrofia severa del VI, FEVI normal y disnea con edema agudo de pulmón. ¿Mecanismo de la disnea?",
+    "respuesta": "Aumento de la presión capilar pulmonar por disfunción diastólica (alteración de la relajación/distensibilidad)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IC diastólica",
+    "pregunta": "¿Qué representa una 'prolongación del patrón de relajación diastólica' en el ecocardiograma?",
+    "respuesta": "Disfunción diastólica con disminución de la distensibilidad miocárdica del VI."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Remodelado",
+    "pregunta": "¿Qué es un desencadenante del remodelado ventricular?",
+    "respuesta": "El aumento de la presión de fin de diástole del VI (estrés parietal), que activa angiotensina II y metaloproteasas."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Aterosclerosis",
+    "pregunta": "¿Cuál es el mecanismo responsable del síndrome coronario agudo?",
+    "respuesta": "La rotura/erosión de la placa aterosclerótica con trombosis sobreagregada y oclusión de la luz arterial."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Aterosclerosis",
+    "pregunta": "¿Qué célula inicia la placa de ateroma cargada de lípidos?",
+    "respuesta": "El macrófago convertido en célula espumosa (foam cell)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Aterosclerosis",
+    "pregunta": "¿Qué NO es un mecanismo de crecimiento de la placa de ateroma?",
+    "respuesta": "La formación de vasa vasorum por sí sola no es el mecanismo; el crecimiento se da por depósito de colesterol, inflamación-reparación y calcificación."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Disfunción endotelial",
+    "pregunta": "¿Qué caracteriza a la disfunción endotelial?",
+    "respuesta": "Aumento de especies reactivas de oxígeno y disminución de la biodisponibilidad de óxido nítrico (predominio vasoconstrictor)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "¿Qué biomarcador es el más sensible y específico de necrosis miocárdica?",
+    "respuesta": "La troponina (T o I) cardíaca."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "Infarto anteroseptal: ¿qué derivaciones y qué arteria coronaria?",
+    "respuesta": "Derivaciones V1-V3; arteria descendente anterior."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "¿Qué cara y arteria corresponden a las derivaciones DII, DIII y aVF?",
+    "respuesta": "Cara inferior; arteria coronaria derecha (descendente posterior)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "¿Qué cara y arteria corresponden a las derivaciones DI y aVL / V5-V6?",
+    "respuesta": "Cara lateral; arteria circunfleja."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "SCA",
+    "pregunta": "¿Qué significa el supradesnivel del segmento ST en el ECG?",
+    "respuesta": "Obstrucción coronaria completa con lesión transmural (IAM con elevación del ST)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "SCA",
+    "pregunta": "¿Qué significa el infradesnivel del ST con onda T negativa?",
+    "respuesta": "Isquemia subendocárdica por obstrucción parcial del flujo (SCA sin elevación del ST)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "¿Cuál es la complicación mecánica del IAM con nuevo soplo sistólico e insuficiencia cardíaca derecha aguda?",
+    "respuesta": "Insuficiencia mitral aguda por ruptura de músculo papilar (o comunicación interventricular)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "Desde el punto de vista hemodinámico en un IAM anterior con rales, ¿qué se espera?",
+    "respuesta": "Aumento de la presión capilar pulmonar (congestión)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Angina",
+    "pregunta": "¿Cuál es el fármaco de primera elección para la angina de esfuerzo crónica?",
+    "respuesta": "El betabloqueante (p. ej. atenolol)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Angina",
+    "pregunta": "¿Cómo influyen poscarga y frecuencia cardíaca en la demanda miocárdica de oxígeno?",
+    "respuesta": "A mayor poscarga y mayor frecuencia, mayor consumo miocárdico de oxígeno."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Angina",
+    "pregunta": "¿Qué es la angina de Prinzmetal (variante)?",
+    "respuesta": "Angina por vasoespasmo coronario, con supradesnivel transitorio del ST en reposo."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "Mujer joven con HTA severa y soplo abdominal, estenosis de arteria renal del 90%. ¿Mecanismo?",
+    "respuesta": "Activación del sistema renina-angiotensina-aldosterona (HTA renovascular)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "HTA resistente con aldosterona 3000 ng/dL. ¿Mecanismo primario de la HTA?",
+    "respuesta": "Retención de sodio y agua por exceso mineralocorticoide (hiperaldosteronismo primario)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "En el hiperaldosteronismo primario, ¿cómo está la renina plasmática?",
+    "respuesta": "Indetectable/suprimida (a diferencia de la HTA renovascular, donde está elevada)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "¿Qué grupo farmacológico está indicado por mecanismo en el hiperaldosteronismo primario?",
+    "respuesta": "Los antagonistas del receptor mineralocorticoide (espironolactona, eplerenona)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "¿Por qué receptor median los efectos del simpático sobre la resistencia periférica?",
+    "respuesta": "Por el receptor alfa-1 (vasoconstricción)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "¿Cómo es el daño cardíaco de órgano blanco por HTA?",
+    "respuesta": "Hipertrofia ventricular izquierda concéntrica por aumento de la síntesis de proteínas miocárdicas, con disfunción diastólica."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "¿Por qué mecanismo el SAOS produce hipertensión arterial?",
+    "respuesta": "Por descarga de catecolaminas en los microdespertares (activación simpática)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "Mujer de 80 años con disnea y soplo mesosistólico en foco aórtico, eco con estenosis aórtica severa. ¿Qué dato NO es compatible?",
+    "respuesta": "Una presión de fin de diástole del VI disminuida (en realidad está aumentada)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "¿Cuál es la tríada sintomática de la estenosis aórtica severa?",
+    "respuesta": "Angina, síncope (de esfuerzo) y disnea/insuficiencia cardíaca."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "¿Cuál es el mecanismo del síncope de esfuerzo en la estenosis aórtica?",
+    "respuesta": "Caída abrupta del gasto cardíaco por obstrucción fija al flujo de salida del VI."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "¿Qué arritmia es frecuente en la estenosis mitral?",
+    "respuesta": "La fibrilación auricular (por dilatación de la aurícula izquierda)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "¿Qué soplo produce la insuficiencia mitral?",
+    "respuesta": "Soplo holosistólico en el ápex irradiado a la axila."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Endocarditis",
+    "pregunta": "Paciente febril con soplo nuevo de insuficiencia mitral severa y vegetación valvular en el eco. ¿Diagnóstico?",
+    "respuesta": "Endocarditis infecciosa con destrucción valvular aguda."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Endocarditis",
+    "pregunta": "¿Cuál es la lesión característica de la endocarditis infecciosa?",
+    "respuesta": "La vegetación (trombo de fibrina, plaquetas y microorganismos) sobre la válvula."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Arritmias",
+    "pregunta": "¿Cuál es el mecanismo electrofisiológico del flutter auricular?",
+    "respuesta": "Una macrorreentrada en la aurícula derecha."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Arritmias",
+    "pregunta": "¿Cuál es el mecanismo de la fibrilación auricular?",
+    "respuesta": "Múltiples microrreentradas auriculares (actividad eléctrica caótica)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Arritmias",
+    "pregunta": "Paciente reanimado de muerte súbita en la vía pública. ¿Qué arritmia se asocia con mayor frecuencia?",
+    "respuesta": "La fibrilación ventricular."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué criterios definen el ritmo sinusal?",
+    "respuesta": "Toda onda P seguida de QRS, con P positiva en DII y negativa en aVR, a frecuencia regular."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué signo electrocardiográfico es patognomónico del bloqueo AV completo?",
+    "respuesta": "La disociación entre la actividad eléctrica auricular y ventricular."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué alteración del ECG contraindica la amiodarona?",
+    "respuesta": "El QT prolongado (riesgo de torsade de pointes)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Cómo se expresa el crecimiento auricular izquierdo en la onda P?",
+    "respuesta": "Onda P ancha y mellada ('P mitrale'), por crecimiento de su segundo componente."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué define un QRS ancho en el bloqueo completo de rama?",
+    "respuesta": "Duración del QRS igual o mayor a 120 ms."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Cómo se manifiesta el bloqueo AV de primer grado?",
+    "respuesta": "Prolongación del intervalo PR mayor a 200 ms (0,20 s), con toda P conducida."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Síncope",
+    "pregunta": "¿Cuál es el mecanismo fisiopatológico común del síncope?",
+    "respuesta": "La hipoperfusión cerebral global transitoria (caída del gasto o de la resistencia periférica)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "TEP",
+    "pregunta": "Disnea súbita, hemoptisis, hipotensión e HTP 80 mmHg con angiotomografía positiva. ¿Diagnóstico?",
+    "respuesta": "Tromboembolismo pulmonar con shock obstructivo."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "TEP",
+    "pregunta": "¿Cuál es el mecanismo de la hipertensión pulmonar en el TEP agudo?",
+    "respuesta": "Aumento brusco de la presión y resistencia de las arterias pulmonares por obstrucción del lecho vascular."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "TEP",
+    "pregunta": "¿Cuál es el fármaco EV indicado en el TEP con shock (inestable)?",
+    "respuesta": "El fibrinolítico (rTPA, alteplasa)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Miocardiopatías",
+    "pregunta": "Joven de 35 años con HVI, mutación MYBPC3 y síncope de esfuerzo. ¿Diagnóstico?",
+    "respuesta": "Miocardiopatía hipertrófica."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Miocardiopatías",
+    "pregunta": "¿Por qué hay infradesnivel del ST en el esfuerzo en la miocardiopatía hipertrófica?",
+    "respuesta": "La poscarga/hipertrofia aumenta la tensión parietal y reduce el aporte de O2 al subendocardio (isquemia subendocárdica)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Miocardiopatías",
+    "pregunta": "¿Qué tipo de disfunción predomina en la miocardiopatía dilatada?",
+    "respuesta": "La disfunción sistólica (FEVI reducida, dilatación de cámaras)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Shock",
+    "pregunta": "¿Cómo se define el shock, independientemente de su etiología?",
+    "respuesta": "Por hipoperfusión tisular sistémica."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Shock",
+    "pregunta": "Joven con hemorragia digestiva, PA 70/40, PVC 4, oliguria. ¿Tipo de shock?",
+    "respuesta": "Shock hipovolémico (hemorrágico)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Shock",
+    "pregunta": "¿Sobre qué receptor actúa la noradrenalina para producir vasoconstricción periférica?",
+    "respuesta": "Sobre los receptores alfa-1."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Shock",
+    "pregunta": "¿Qué tipo de shock cursa con presión venosa central baja?",
+    "respuesta": "El hipovolémico y el distributivo (en el obstructivo y cardiogénico la PVC está alta)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuál es el efecto y mecanismo de la estreptoquinasa?",
+    "respuesta": "Fibrinolítico: activador indirecto del plasminógeno."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuál es el mecanismo del clopidogrel?",
+    "respuesta": "Inhibición irreversible del receptor plaquetario P2Y12 del ADP."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Qué prueba de laboratorio se altera con AAS y clopidogrel?",
+    "respuesta": "El tiempo de sangría (función plaquetaria)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuántos días antes de una cirugía se suspende el AAS?",
+    "respuesta": "De 7 a 10 días (vida media de la plaqueta)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuál es la vía de administración de la enoxaparina (HBPM)?",
+    "respuesta": "Subcutánea."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cómo se monitoriza la HBPM en casos especiales (embarazo, IRC, obesidad)?",
+    "respuesta": "Midiendo la actividad anti-factor Xa."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuál es el efecto deseado de la furosemida en la insuficiencia cardíaca?",
+    "respuesta": "Reducir la precarga (diurético de asa, descongestiona)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuál es el mecanismo de la amlodipina?",
+    "respuesta": "Inhibe la entrada de calcio al músculo liso vascular (dihidropiridina, vasodilatador)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿La amlodipina pertenece al mismo grupo que verapamilo y diltiazem?",
+    "respuesta": "No; la amlodipina es dihidropiridina (vascular); verapamilo y diltiazem son no-dihidropiridínicos (cardioselectivos)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Cuáles son las propiedades farmacológicas de la nitroglicerina?",
+    "respuesta": "Vasodilatador (dador de NO) que reduce precarga (venodilatación) y, a dosis altas, poscarga."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "Mencione un fármaco inotrópico positivo y uno que NO lo sea.",
+    "respuesta": "Inotrópicos positivos: dobutamina, milrinona, levosimendán. NO inotrópico positivo: amiodarona (antiarrítmico)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Qué efecto NO corresponde al valsartán (ARA II)?",
+    "respuesta": "Aumentar la actividad de la ECA; el ARA II bloquea el receptor AT1 (aumenta renina y angiotensina II circulante, baja aldosterona)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Cardiopatías congénitas",
+    "pregunta": "Varón con soplo desde la infancia, frémito en borde esternal izquierdo y FA. ¿Diagnóstico?",
+    "respuesta": "Comunicación interventricular (CIV)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Cardiopatías congénitas",
+    "pregunta": "¿Qué dirección tiene el shunt inicial en la CIV?",
+    "respuesta": "De izquierda a derecha (puede invertirse a derecha-izquierda con síndrome de Eisenmenger)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Cómo están precarga y contractilidad en una miocardiopatía dilatada descompensada?",
+    "respuesta": "Precarga aumentada y contractilidad disminuida."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Hipertensión venosa",
+    "pregunta": "¿Qué signo clínico refleja la hipertensión venosa central?",
+    "respuesta": "La ingurgitación yugular."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Hipertensión venosa",
+    "pregunta": "¿Cuál es la causa de hipertensión venosa central?",
+    "respuesta": "La insuficiencia cardíaca derecha."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Chagas",
+    "pregunta": "¿Qué miocardiopatía produce la enfermedad de Chagas crónica?",
+    "respuesta": "Miocardiopatía dilatada con trastornos de conducción (típicamente bloqueo de rama derecha)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué arteria irriga el nódulo sinusal en la mayoría de las personas?",
+    "respuesta": "La arteria coronaria derecha."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Qué efecto tiene el enalapril (IECA) en la IC?",
+    "respuesta": "Reduce la poscarga e inhibe el remodelado (bloquea la conversión de angiotensina I a II)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Por qué los IECA producen tos seca?",
+    "respuesta": "Por acumulación de bradicinina (al inhibir la ECA, que normalmente la degrada)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Qué precaución electrolítica requieren IECA, ARA II y espironolactona?",
+    "respuesta": "Vigilar la hiperkalemia."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Aterosclerosis",
+    "pregunta": "Mencione factores de riesgo mayores de aterosclerosis.",
+    "respuesta": "Tabaquismo, HTA, diabetes, dislipidemia (LDL alto, HDL bajo) y edad/sexo masculino."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Síndrome metabólico",
+    "pregunta": "¿Qué conjunto de variables predice riesgo cardiovascular elevado?",
+    "respuesta": "HDL bajo, obesidad, presión arterial elevada e hiperglucemia (componentes del síndrome metabólico)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Qué clase funcional (NYHA) implica síntomas con esfuerzos menores que los ordinarios?",
+    "respuesta": "La clase funcional III."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "IAM",
+    "pregunta": "¿Qué son los criterios de reperfusión tras fibrinólisis?",
+    "respuesta": "Alivio del dolor, descenso del ST, arritmias de reperfusión y pico precoz de enzimas."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Edema agudo de pulmón",
+    "pregunta": "¿Cuál es el mecanismo del edema agudo de pulmón cardiogénico?",
+    "respuesta": "Aumento de la presión hidrostática capilar pulmonar por falla del VI."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Pericardio",
+    "pregunta": "¿Qué hallazgo clínico sugiere taponamiento cardíaco?",
+    "respuesta": "Hipotensión, ingurgitación yugular y ruidos cardíacos apagados (tríada de Beck), con pulso paradójico."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Qué fármaco hipolipemiante reduce la síntesis hepática de colesterol?",
+    "respuesta": "Las estatinas (inhiben la HMG-CoA reductasa)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Arritmias",
+    "pregunta": "¿Qué maniobra ayuda a diagnosticar el flutter/taquicardia supraventricular?",
+    "respuesta": "El masaje del seno carotídeo (enlentece la conducción AV y desenmascara las ondas auriculares)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Hemodinamia",
+    "pregunta": "¿Qué cateter mide la presión capilar pulmonar (presión de enclavamiento)?",
+    "respuesta": "El catéter de Swan-Ganz (de arteria pulmonar)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "En la insuficiencia mitral, ¿qué ocurre con el vaciado del VI durante la sístole?",
+    "respuesta": "Parte del volumen regurgita a la aurícula izquierda, aumentando la presión auricular."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Qué fármaco antidiabético tiene beneficio probado en insuficiencia cardíaca?",
+    "respuesta": "Los inhibidores de SGLT2 (dapagliflozina, empagliflozina)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué genera el bloqueo completo de rama derecha en V1?",
+    "respuesta": "Un patrón rsR' (orejas de conejo) con QRS ancho y alteración de la repolarización."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "HTA",
+    "pregunta": "¿Qué es una emergencia hipertensiva?",
+    "respuesta": "Elevación severa de la PA con daño agudo de órgano blanco (edema de pulmón, encefalopatía, IAM)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Aterosclerosis",
+    "pregunta": "¿Qué citoquinas amplifican la inflamación de la placa de ateroma?",
+    "respuesta": "La IL-6 y la IL-1 beta."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Angina",
+    "pregunta": "¿Qué diferencia hemodinámica hay entre angina estable e inestable?",
+    "respuesta": "La estable aparece con esfuerzo (demanda); la inestable, en reposo por inestabilización de la placa (oferta)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Insuficiencia cardíaca",
+    "pregunta": "¿Qué mecanismo de Frank-Starling se agota en la IC avanzada?",
+    "respuesta": "El aumento de precarga deja de incrementar el volumen sistólico (la curva se aplana)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Fármacos CV",
+    "pregunta": "¿Qué efecto buscan los betabloqueantes en la insuficiencia cardíaca crónica?",
+    "respuesta": "Frenar la activación simpática deletérea y el remodelado (mejoran la sobrevida)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Cor pulmonale",
+    "pregunta": "¿Qué es el cor pulmonale?",
+    "respuesta": "La hipertrofia/dilatación del ventrículo derecho secundaria a hipertensión pulmonar por enfermedad respiratoria."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "ECG",
+    "pregunta": "¿Qué representa el segmento ST en el potencial de acción ventricular?",
+    "respuesta": "La fase de meseta (fase 2), de repolarización lenta."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Síncope",
+    "pregunta": "¿Qué tipo de síncope es benigno y mediado por hipotensión/bradicardia refleja?",
+    "respuesta": "El síncope vasovagal (neuromediado)."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "¿Qué consecuencia ventricular produce la sobrecarga de presión (estenosis aórtica)?",
+    "respuesta": "Hipertrofia concéntrica del VI."
+  },
+  {
+    "materia": "Cardiología",
+    "tema": "Valvulopatías",
+    "pregunta": "¿Qué consecuencia produce la sobrecarga de volumen (insuficiencia aórtica/mitral)?",
+    "respuesta": "Dilatación e hipertrofia excéntrica del VI."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Cómo se define el asma bronquial?",
+    "respuesta": "Enfermedad inflamatoria crónica de la vía aérea con obstrucción bronquial reversible e hiperreactividad."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué células componen el patrón inflamatorio del asma?",
+    "respuesta": "Mastocitos activados, eosinófilos, macrófagos y linfocitos T helper (Th2)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué mediador inflamatorio está clásicamente involucrado en el asma?",
+    "respuesta": "Los leucotrienos."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué alteraciones producen la obstrucción bronquial en la crisis asmática?",
+    "respuesta": "Broncoconstricción del músculo liso, edema/congestión de la pared y tapones de moco (exudado inflamatorio)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué resultado espirométrico aparece en una crisis asmática?",
+    "respuesta": "Disminución del flujo pico espiratorio (y del FEV1 y del índice FEV1/FVC)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Cuál es el mecanismo de la insuficiencia respiratoria aguda en el asma?",
+    "respuesta": "Trastorno de la relación ventilación/perfusión (V/Q)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué fármaco oral antiinflamatorio no esteroide se usa en asma?",
+    "respuesta": "El montelukast (antagonista de los receptores de leucotrienos)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Cuál es el mecanismo del salbutamol para reducir la resistencia de la vía aérea?",
+    "respuesta": "Es agonista de los receptores beta-2 adrenérgicos (broncodilatación)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "Mencione un beta-2 agonista de acción prolongada (LABA).",
+    "respuesta": "El formoterol (o salmeterol/olodaterol)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué marcador refleja la inflamación eosinofílica (fenotipo Th2) en el asma?",
+    "respuesta": "El óxido nítrico exhalado (FENO) elevado."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué respuesta terapéutica caracteriza al asma con perfil Th2 alto?",
+    "respuesta": "Buena respuesta a los corticoides inhalados."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "En un fumador asmático, ¿qué mediador se eleva primariamente ante la injuria del epitelio por el tabaco?",
+    "respuesta": "La linfopoyetina estromal tímica (TSLP)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Qué característica espirométrica diagnostica la EPOC?",
+    "respuesta": "Limitación ventilatoria obstructiva (FEV1/FVC <0,70) sin respuesta significativa al broncodilatador."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Qué define el patrón ventilatorio obstructivo?",
+    "respuesta": "FEV1/FVC disminuido (<70% o por debajo del límite inferior de la normalidad)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Qué enzima/citoquina media la destrucción proteolítica del parénquima en el EPOC del fumador?",
+    "respuesta": "El aumento de IL-8 (de macrófagos y epitelio bronquial) que recluta neutrófilos liberadores de proteasas/elastasa."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Enfisema",
+    "pregunta": "¿Qué tipo de enfisema produce el tabaquismo y dónde predomina?",
+    "respuesta": "Enfisema centrolobulillar, de predominio en lóbulos superiores."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Enfisema",
+    "pregunta": "¿Qué tipo de enfisema produce el déficit de alfa-1-antitripsina?",
+    "respuesta": "Enfisema panlobulillar, de predominio en bases."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Bronquitis crónica",
+    "pregunta": "¿Qué lesiones morfológicas produce la bronquitis crónica del fumador?",
+    "respuesta": "Hipertrofia e hiperplasia del aparato mucosecretor, exceso de moco, infiltración inflamatoria y fibrosis peribronquial."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Espirometría",
+    "pregunta": "FEV1/FVC 58, FEV1 34%, sin cambio post-broncodilatador. ¿Patrón?",
+    "respuesta": "Limitación ventilatoria obstructiva sin respuesta al broncodilatador."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Espirometría",
+    "pregunta": "¿Qué criterio define una respuesta significativa al broncodilatador?",
+    "respuesta": "Aumento del FEV1 (o FVC) mayor al 12% y mayor a 200 ml respecto del basal."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Espirometría",
+    "pregunta": "FVC 71% que sube a 84%, FEV1 62% que sube a 81% (+28%) post-BD. ¿Patrón?",
+    "respuesta": "Obstructivo con respuesta al broncodilatador (patrón asmático)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Espirometría",
+    "pregunta": "¿Cómo se define el patrón restrictivo?",
+    "respuesta": "Capacidad pulmonar total (CPT/TLC) disminuida (<80%) con relación FEV1/FVC normal o aumentada."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Volúmenes pulmonares",
+    "pregunta": "¿Cómo se mide la capacidad pulmonar total y los volúmenes no movilizables?",
+    "respuesta": "Por pletismografía corporal."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Volúmenes pulmonares",
+    "pregunta": "En el EPOC con atrapamiento aéreo, ¿cómo está la relación VR/CPT?",
+    "respuesta": "Elevada (>45%), por aumento del volumen residual."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "DLCO",
+    "pregunta": "¿Qué evalúa la DLCO y cómo está en EPOC enfisematoso o fibrosis?",
+    "respuesta": "Evalúa la capacidad de difusión; está disminuida por pérdida de superficie de intercambio (membrana)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "DLCO",
+    "pregunta": "DLCO 45% en un paciente con enfermedad intersticial. ¿Qué indica?",
+    "respuesta": "Alteración del intercambio gaseoso por disminución de la conductancia de membrana."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Gasometría",
+    "pregunta": "pO2 51, pCO2 38, HCO3 26,5, SO2 85%, FiO2 0,21. ¿Interpretación?",
+    "respuesta": "Hipoxemia sin hipercapnia, con insuficiencia respiratoria (pO2<60) y DA-aO2 elevada."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Gasometría",
+    "pregunta": "¿Qué valor de pO2 arterial define insuficiencia respiratoria?",
+    "respuesta": "pO2 menor a 60 mmHg (respirando aire ambiente)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Insuficiencia respiratoria",
+    "pregunta": "Diferencie insuficiencia respiratoria tipo I y tipo II.",
+    "respuesta": "Tipo I: hipoxémica (pO2 baja, pCO2 normal/baja); tipo II: hipercápnica (pO2 baja + pCO2 alta), por hipoventilación/fatiga."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Intercambio gaseoso",
+    "pregunta": "¿Qué es el efecto 'espacio muerto' en la relación V/Q?",
+    "respuesta": "Zonas bien ventiladas pero mal perfundidas (V/Q alto), como en el TEP."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Intercambio gaseoso",
+    "pregunta": "¿Qué es el efecto 'shunt' o cortocircuito?",
+    "respuesta": "Zonas perfundidas pero no ventiladas (V/Q = 0); no corrige con oxígeno suplementario."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Intercambio gaseoso",
+    "pregunta": "¿Cuál es el único mecanismo de hipoxemia que cursa con DA-aO2 normal?",
+    "respuesta": "La hipoventilación alveolar (y la baja FiO2/altura)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Neumonía",
+    "pregunta": "¿Cuál es el agente más frecuente de neumonía lobar adquirida en la comunidad?",
+    "respuesta": "Streptococcus pneumoniae (neumococo)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Neumonía",
+    "pregunta": "¿Qué vacuna está indicada en un paciente EPOC?",
+    "respuesta": "La antineumocócica (y la antigripal anual)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Neumonía",
+    "pregunta": "¿Cómo se afecta la distensibilidad pulmonar (Dp) y la presión transpulmonar en una neumonía multilobar?",
+    "respuesta": "Distensibilidad disminuida y presión transpulmonar aumentada (pulmón rígido)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿Qué estudio diagnostica la apnea obstructiva del sueño?",
+    "respuesta": "La polisomnografía (o poligrafía respiratoria nocturna)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿A partir de cuántos segundos sin flujo aéreo se define una apnea?",
+    "respuesta": "10 segundos o más."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿Qué caracteriza a la apnea obstructiva frente a la central?",
+    "respuesta": "La obstructiva mantiene los movimientos toracoabdominales (esfuerzo contra vía aérea cerrada); la central los abole."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿A qué se debe el deterioro neurocognitivo en el SAOS?",
+    "respuesta": "A la hipoxia intermitente a largo plazo."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿Cómo se espera la espirometría en un SAOS no complicado (IMC normal)?",
+    "respuesta": "Dentro de límites normales (el SAOS es un trastorno del sueño, no de la mecánica ventilatoria diurna)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿Qué índice cuantifica la gravedad del SAOS?",
+    "respuesta": "El índice de apneas-hipopneas (IAH), eventos por hora."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Fibrosis pulmonar",
+    "pregunta": "¿Cuál es el principal factor genético del envejecimiento pulmonar prematuro en la fibrosis pulmonar idiopática?",
+    "respuesta": "Los telómeros cortos."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Fibrosis pulmonar",
+    "pregunta": "¿Qué mecanismo de hipoxemia explica la caída de saturación en la prueba de marcha en la FPI?",
+    "respuesta": "La alteración de la difusión (engrosamiento de la membrana alveolocapilar)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Restrictivo",
+    "pregunta": "En una enfermedad intersticial, ¿cómo están el trabajo elástico y el viscoso?",
+    "respuesta": "Trabajo elástico aumentado (pulmón rígido) y trabajo viscoso normal."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Obstructivo",
+    "pregunta": "En el EPOC, ¿cómo están el trabajo viscoso y la DA-aO2?",
+    "respuesta": "Trabajo viscoso aumentado (resistencia de vía aérea) y DA-aO2 elevada."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "HTP",
+    "pregunta": "¿Qué factor contribuye a la hipertensión pulmonar en la enfermedad respiratoria crónica?",
+    "respuesta": "La vasoconstricción hipóxica en áreas con V/Q baja (y el remodelado vascular y la poliglobulia)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Cor pulmonale",
+    "pregunta": "¿Qué signos sugieren cor pulmonale en el examen físico?",
+    "respuesta": "Segundo ruido pulmonar aumentado, ingurgitación yugular, edemas y hepatomegalia (falla derecha)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Curva flujo-volumen",
+    "pregunta": "¿Qué morfología tiene la curva flujo-volumen en una obstrucción extratorácica dinámica de vía aérea mayor?",
+    "respuesta": "Aplanamiento (cajón) de la rama inspiratoria."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Curva flujo-volumen",
+    "pregunta": "¿Qué morfología tiene la obstrucción intratorácica variable de vía aérea central?",
+    "respuesta": "Aplanamiento (cajón) de la rama espiratoria."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Mecánica respiratoria",
+    "pregunta": "¿Qué parámetro sugiere debilidad diafragmática?",
+    "respuesta": "Caída de la FVC mayor al 10% en decúbito supino."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Fármacos",
+    "pregunta": "Mencione un broncodilatador anticolinérgico de acción prolongada.",
+    "respuesta": "El umeclidinio (o tiotropio)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Fármacos",
+    "pregunta": "¿Cuál es el mecanismo de acción del bromuro de ipratropio?",
+    "respuesta": "Antagonista muscarínico (anticolinérgico), broncodilatador."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Fármacos",
+    "pregunta": "¿Cuál es el mecanismo antitusígeno de la codeína?",
+    "respuesta": "Agonista opioide con alta afinidad por receptores mu, que actúa sobre el centro de la tos."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Fármacos",
+    "pregunta": "¿Qué flujo inhalatorio favorece el depósito de fármacos con dispositivos de polvo seco?",
+    "respuesta": "Un flujo de 30 a 60 litros/minuto."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "BIPAP",
+    "pregunta": "¿Cuál es la contribución de la BIPAP en la agudización del EPOC?",
+    "respuesta": "Contrarresta la auto-PEEP, reduce el trabajo respiratorio y corrige la hipercapnia."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Cáncer de pulmón",
+    "pregunta": "¿Qué tipo histológico de cáncer de pulmón es central/hiliar y se asocia al tabaco?",
+    "respuesta": "El carcinoma epidermoide (escamoso)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Cáncer de pulmón",
+    "pregunta": "¿Qué cáncer de pulmón es de localización periférica y el más frecuente en no fumadores?",
+    "respuesta": "El adenocarcinoma."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Cáncer de pulmón",
+    "pregunta": "¿Qué cáncer de pulmón es central, muy agresivo y se asocia a síndromes paraneoplásicos (SIADH, Cushing)?",
+    "respuesta": "El carcinoma de células pequeñas (microcítico)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Cáncer de pulmón",
+    "pregunta": "¿Qué síndrome paraneoplásico (hipercalcemia por PTHrP) produce el carcinoma epidermoide?",
+    "respuesta": "Hipercalcemia humoral por secreción de PTHrP."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Tabaquismo",
+    "pregunta": "¿Cómo se calcula el índice paquetes-año?",
+    "respuesta": "Paquetes diarios × años de consumo (20 cig/día por 45 años = 45 paquetes-año)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Poliglobulia",
+    "pregunta": "¿Qué examen diferencia poliglobulia primaria de secundaria al tabaquismo/hipoxia?",
+    "respuesta": "El dosaje de eritropoyetina (baja en la primaria, alta en la secundaria)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué interleucina central impulsa la eosinofilia en el asma Th2?",
+    "respuesta": "La IL-5."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Espirometría",
+    "pregunta": "FVC 80% sin cambio, FEV1 34% que sube a 40%, FEV1/FVC 58. ¿Patrón?",
+    "respuesta": "Limitación ventilatoria obstructiva sin respuesta significativa al broncodilatador."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Mecánica respiratoria",
+    "pregunta": "¿Qué es la distensibilidad (compliance) pulmonar?",
+    "respuesta": "El cambio de volumen por unidad de cambio de presión; disminuye en enfermedades restrictivas."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Surfactante",
+    "pregunta": "¿Qué célula produce el surfactante y cuál es su función?",
+    "respuesta": "El neumocito tipo II; reduce la tensión superficial y evita el colapso alveolar."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SDRA",
+    "pregunta": "¿Qué mecanismo de hipoxemia predomina en el SDRA y por qué no corrige con O2?",
+    "respuesta": "El shunt intrapulmonar (alvéolos colapsados/ocupados perfundidos), refractario al oxígeno."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Neumonía",
+    "pregunta": "¿Qué agentes causan neumonía atípica?",
+    "respuesta": "Mycoplasma pneumoniae, Chlamydophila y Legionella."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma vs EPOC",
+    "pregunta": "¿Cuál es la diferencia espirométrica clave entre asma y EPOC?",
+    "respuesta": "La obstrucción del asma es reversible con broncodilatador; la del EPOC es fija (poco reversible)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Derrame pleural",
+    "pregunta": "¿Qué criterios diferencian exudado de trasudado pleural?",
+    "respuesta": "Los criterios de Light (relación proteínas y LDH pleural/sérica); el exudado tiene proteínas y LDH altas."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Insuficiencia respiratoria",
+    "pregunta": "¿Qué mecanismo de hipoxemia es el más frecuente en la enfermedad pulmonar?",
+    "respuesta": "La alteración de la relación ventilación/perfusión (V/Q)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Por qué hay que tener precaución con el O2 a alto flujo en el EPOC retenedor?",
+    "respuesta": "Puede empeorar la hipercapnia (por supresión del estímulo hipóxico y aumento del espacio muerto/efecto Haldane)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué célula libera histamina y leucotrienos en la fase inmediata del asma alérgica?",
+    "respuesta": "El mastocito sensibilizado (degranulación mediada por IgE)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "FPI",
+    "pregunta": "¿Cuál es el patrón radiológico/tomográfico típico de la fibrosis pulmonar idiopática?",
+    "respuesta": "El patrón de neumonía intersticial usual (UIP): panalización y reticulación subpleural basal."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "HTP",
+    "pregunta": "¿Qué valor de presión arterial pulmonar media define hipertensión pulmonar?",
+    "respuesta": "Una PAP media mayor a 20-25 mmHg (en reposo)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Tabaquismo",
+    "pregunta": "¿Qué fármaco de cesación tabáquica es un agonista parcial del receptor nicotínico?",
+    "respuesta": "La vareniclina."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Cuál es el tratamiento de la crisis asmática aguda?",
+    "respuesta": "Beta-2 agonistas de acción corta (salbutamol) inhalados más corticoides sistémicos."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Qué fenotipos clínicos clásicos tiene el EPOC?",
+    "respuesta": "El 'soplador rosado' (enfisematoso) y el 'congestivo azul' (bronquítico crónico)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Gasometría",
+    "pregunta": "¿Cómo se calcula la DA-aO2 (diferencia alvéolo-arterial)?",
+    "respuesta": "PAO2 (calculada con la ecuación del gas alveolar) menos la PaO2 medida; se eleva cuando hay alteración del intercambio."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Volúmenes pulmonares",
+    "pregunta": "¿Qué es la capacidad residual funcional (CRF)?",
+    "respuesta": "El volumen de aire que queda en el pulmón al final de una espiración normal (VR + VRE)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Atelectasia",
+    "pregunta": "¿Qué es una atelectasia?",
+    "respuesta": "El colapso del parénquima pulmonar con pérdida de volumen (por obstrucción, compresión o falta de surfactante)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma ocupacional",
+    "pregunta": "¿Qué orienta a asma ocupacional?",
+    "respuesta": "Síntomas que mejoran en los días libres/vacaciones y empeoran al volver al trabajo."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Mecanismos hipoxemia",
+    "pregunta": "¿Cuál de los mecanismos de hipoxemia corrige completamente con oxígeno al 100%?",
+    "respuesta": "Todos excepto el shunt (la alteración V/Q, la difusión y la hipoventilación corrigen; el shunt no)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Espirometría",
+    "pregunta": "¿Qué es el FEF 25-75% y qué refleja su caída?",
+    "respuesta": "El flujo espiratorio forzado medio; su caída sugiere obstrucción de la pequeña vía aérea."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Neumonía",
+    "pregunta": "¿Qué fases anatomopatológicas atraviesa la neumonía lobar?",
+    "respuesta": "Congestión, hepatización roja, hepatización gris y resolución."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Qué clasifica la gravedad espirométrica del EPOC (GOLD)?",
+    "respuesta": "El porcentaje del FEV1 posbroncodilatador respecto del teórico."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Cuál es el tratamiento controlador de base del asma persistente?",
+    "respuesta": "Los corticoides inhalados (solos o combinados con LABA)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Tromboembolismo",
+    "pregunta": "¿Qué hallazgo gasométrico clásico tiene el TEP?",
+    "respuesta": "Hipoxemia con hipocapnia (alcalosis respiratoria) y DA-aO2 elevada."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "DLCO",
+    "pregunta": "¿En qué situación aumenta la DLCO?",
+    "respuesta": "En la hemorragia alveolar (la sangre intraalveolar capta CO) y en la poliglobulia."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Mecánica",
+    "pregunta": "¿Qué es la auto-PEEP en el EPOC?",
+    "respuesta": "La presión positiva al final de la espiración por atrapamiento aéreo (vaciado incompleto)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué patrón celular en esputo tiene el asma eosinofílica vs neutrofílica?",
+    "respuesta": "La eosinofílica (Th2) responde a corticoides; la neutrofílica suele ser corticorresistente."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Cáncer de pulmón",
+    "pregunta": "¿Qué tumor pleural se asocia a la exposición a asbesto?",
+    "respuesta": "El mesotelioma."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Bronquiectasias",
+    "pregunta": "¿Qué son las bronquiectasias?",
+    "respuesta": "Dilataciones bronquiales irreversibles por destrucción de la pared, con tos productiva crónica e infecciones a repetición."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Sarcoidosis",
+    "pregunta": "¿Qué granuloma caracteriza a la sarcoidosis pulmonar?",
+    "respuesta": "Granuloma no caseificante (no necrotizante), con adenopatías hiliares bilaterales."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Tuberculosis",
+    "pregunta": "¿Qué tipo de necrosis caracteriza al granuloma tuberculoso?",
+    "respuesta": "La necrosis caseosa (caseificante)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué dispositivo evalúa la obstrucción de forma domiciliaria en asma?",
+    "respuesta": "El medidor de pico flujo espiratorio (peak flow)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Insuficiencia respiratoria",
+    "pregunta": "¿Qué patrón ácido-base acompaña a la insuficiencia respiratoria hipercápnica crónica?",
+    "respuesta": "Acidosis respiratoria crónica compensada (HCO3 elevado por retención renal)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "SAOS",
+    "pregunta": "¿Cuál es el tratamiento de elección del SAOS moderado-severo?",
+    "respuesta": "La presión positiva continua en la vía aérea (CPAP nocturna)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Enfisema",
+    "pregunta": "¿Por qué el enfisema disminuye el intercambio gaseoso si 'aumenta' el espacio aéreo?",
+    "respuesta": "Porque destruye los tabiques alveolares, reduciendo la superficie real de intercambio y el lecho capilar."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Asma",
+    "pregunta": "¿Qué clase de fármaco es el budesonide?",
+    "respuesta": "Un corticoide inhalado (antiinflamatorio controlador)."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "EPOC",
+    "pregunta": "¿Qué es el roflumilast?",
+    "respuesta": "Un inhibidor de la fosfodiesterasa-4, antiinflamatorio usado en EPOC con bronquitis crónica."
+  },
+  {
+    "materia": "Neumología",
+    "tema": "Restrictivo",
+    "pregunta": "Mencione causas de patrón restrictivo de origen extrapulmonar.",
+    "respuesta": "Obesidad, debilidad neuromuscular, cifoescoliosis y derrame pleural."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemias",
+    "pregunta": "¿Cuál es la causa más común de anemia microcítica hipocrómica?",
+    "respuesta": "La anemia ferropénica (deficiencia de hierro)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemias",
+    "pregunta": "¿Qué parámetro define si una anemia es regenerativa o arregenerativa?",
+    "respuesta": "El recuento de reticulocitos (corregido): elevado = regenerativa; bajo = arregenerativa."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemias",
+    "pregunta": "¿Cómo se clasifica una anemia con VCM bajo y HCM baja?",
+    "respuesta": "Microcítica e hipocrómica."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia ferropénica",
+    "pregunta": "Paciente con sangrado hemorroidal crónico, VCM bajo, HCM baja y ferritina disminuida. ¿Diagnóstico?",
+    "respuesta": "Anemia ferropénica (por pérdida crónica de hierro)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia ferropénica",
+    "pregunta": "¿Cómo están ferritina, TIBC (transferrina) y saturación de transferrina en la ferropenia?",
+    "respuesta": "Ferritina baja, TIBC/transferrina alta y saturación de transferrina baja."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia ferropénica",
+    "pregunta": "¿Cuál es la vía de administración del sulfato ferroso?",
+    "respuesta": "Vía oral."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia ferropénica",
+    "pregunta": "¿Qué favorece la absorción intestinal del hierro oral?",
+    "respuesta": "El ácido ascórbico (vitamina C) y el estómago vacío (medio ácido)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia ferropénica",
+    "pregunta": "¿Cómo está la hepcidina en la ferropenia pura?",
+    "respuesta": "Disminuida (para aumentar la absorción y liberación de hierro)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia de enfermedad crónica",
+    "pregunta": "¿Cuál es el mecanismo clave de la anemia de la inflamación?",
+    "respuesta": "El aumento de la hepcidina (inducida por IL-6), que secuestra el hierro en los macrófagos."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia de enfermedad crónica",
+    "pregunta": "¿Cómo es la morfología de la anemia de enfermedad crónica?",
+    "respuesta": "Habitualmente normocítica y normocrómica (puede ser levemente microcítica), arregenerativa."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia de enfermedad crónica",
+    "pregunta": "¿Cómo distinguir ferropenia de anemia de enfermedad crónica por la ferritina?",
+    "respuesta": "Ferritina baja en ferropenia; ferritina normal o alta en enfermedad crónica (es reactante de fase aguda)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia megaloblástica",
+    "pregunta": "¿Qué déficits causan anemia megaloblástica?",
+    "respuesta": "Déficit de vitamina B12 y/o de ácido fólico."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia megaloblástica",
+    "pregunta": "¿Qué prueba NO es útil para evaluar eritropoyesis ineficaz?",
+    "respuesta": "El nivel de eritropoyetina sérica (sí lo son LDH, bilirrubina y el examen de médula ósea)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia megaloblástica",
+    "pregunta": "¿Qué hallazgos de sangre periférica sugieren megaloblastosis?",
+    "respuesta": "Macroovalocitos y neutrófilos hipersegmentados."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia perniciosa",
+    "pregunta": "¿Cuál es la causa de la anemia perniciosa?",
+    "respuesta": "El déficit de factor intrínseco (gastritis atrófica autoinmune) con malabsorción de B12."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia hemolítica",
+    "pregunta": "¿Qué prueba confirma una anemia hemolítica autoinmune?",
+    "respuesta": "El test de Coombs directo positivo."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia hemolítica",
+    "pregunta": "¿Qué parámetros de laboratorio orientan a hemólisis?",
+    "respuesta": "Reticulocitos altos, LDH alta, bilirrubina indirecta alta y haptoglobina baja."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia hemolítica",
+    "pregunta": "¿Qué eritrocito anómalo caracteriza a la anemia hemolítica microangiopática?",
+    "respuesta": "El esquistocito (glóbulo rojo fragmentado)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "PTT",
+    "pregunta": "Joven con cefalea, púrpura, esquistocitos, plaquetas bajas y reticulocitos altos. ¿Diagnóstico presuntivo?",
+    "respuesta": "Púrpura trombocitopénica trombótica (PTT)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "PTT",
+    "pregunta": "¿Qué dato del frotis confirma la microangiopatía en la PTT?",
+    "respuesta": "La presencia de esquistocitos."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "PTT",
+    "pregunta": "¿Cómo está la médula ósea en la PTT?",
+    "respuesta": "Serie eritroide y megacariocitos normales o aumentados (consumo periférico de plaquetas)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "PTT",
+    "pregunta": "¿Cuál es el déficit enzimático de la PTT?",
+    "respuesta": "Déficit/inhibición de ADAMTS13 (proteasa que escinde el factor von Willebrand)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Cuál es el mecanismo principal de formación del trombo arterial?",
+    "respuesta": "La lesión endotelial (con activación plaquetaria)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Cuál es la tríada de Virchow para la trombosis venosa?",
+    "respuesta": "Estasis sanguínea, hipercoagulabilidad y lesión endotelial."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué prueba evalúa la hemostasia primaria (plaquetas)?",
+    "respuesta": "El tiempo de sangría (y el recuento/función plaquetaria)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué evalúa el TTPK (KPTT/aPTT)?",
+    "respuesta": "La vía intrínseca y común de la coagulación (factores VIII, IX, XI, XII)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué evalúa el tiempo de protrombina (TP/Quick)?",
+    "respuesta": "La vía extrínseca y común (factor VII y factores dependientes de vitamina K)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemofilia",
+    "pregunta": "Niño de 2 años con hemartrosis no traumática, abuelo materno con hemorragias, TTPK prolongado y tiempo de sangría normal. ¿Diagnóstico?",
+    "respuesta": "Hemofilia A (déficit de factor VIII, herencia recesiva ligada al X)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemofilia",
+    "pregunta": "¿Qué prueba confirma la hemofilia A?",
+    "respuesta": "El dosaje del factor VIII (disminuido)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemofilia",
+    "pregunta": "En la hemofilia, ¿el TTPK prolongado corrige con plasma normal?",
+    "respuesta": "Sí (es un déficit de factor); si NO corrige, sugiere un inhibidor (p. ej. anticoagulante lúpico)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "von Willebrand",
+    "pregunta": "¿Qué prueba está característicamente alterada en la enfermedad de von Willebrand?",
+    "respuesta": "El tiempo de sangría prolongado (defecto de la hemostasia primaria)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "von Willebrand",
+    "pregunta": "¿Qué función tiene el factor von Willebrand?",
+    "respuesta": "Media la adhesión plaquetaria y transporta/estabiliza el factor VIII."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Síndrome antifosfolípido",
+    "pregunta": "TTPK prolongado que NO corrige con plasma normal, con trombosis y abortos. ¿Diagnóstico?",
+    "respuesta": "Síndrome antifosfolípido (anticoagulante lúpico)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "Paciente con TVP que recibe el alta con anticoagulante oral directo. ¿Cuál y su mecanismo?",
+    "respuesta": "Apixabán (o rivaroxabán): inhibidor directo del factor Xa."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "¿Cuál es el mecanismo del dabigatrán?",
+    "respuesta": "Inhibición directa de la trombina (factor IIa)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "¿Cuál es el mecanismo de la warfarina/acenocumarol?",
+    "respuesta": "Interferencia en el metabolismo de la vitamina K (inhibe factores II, VII, IX, X)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "¿Con qué prueba se monitoriza la warfarina?",
+    "respuesta": "Con el tiempo de protrombina expresado como RIN/INR."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "¿Cuál es el mecanismo de la heparina no fraccionada?",
+    "respuesta": "Potencia la acción de la antitrombina III (inactiva trombina y Xa); se monitoriza con TTPK."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Antiagregantes",
+    "pregunta": "¿Qué efecto tiene el AAS a dosis bajas sobre la hemostasia?",
+    "respuesta": "Antiagregante plaquetario (inhibe irreversiblemente la COX-1 plaquetaria, bloqueando el tromboxano A2)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Fibrinolíticos",
+    "pregunta": "¿Cuál es el mecanismo de los fibrinolíticos (rTPA, estreptoquinasa)?",
+    "respuesta": "Activan el plasminógeno a plasmina, que degrada la fibrina del trombo."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemia aguda",
+    "pregunta": "¿Qué porcentaje de blastos en médula ósea define leucemia aguda?",
+    "respuesta": "20% o más de blastos."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemia aguda",
+    "pregunta": "¿Cuál es la característica fisiopatológica central de la leucemia aguda?",
+    "respuesta": "Las células leucémicas adquieren ventaja proliferativa y se bloquea la maduración hematopoyética."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LLA",
+    "pregunta": "¿Qué resultado citoquímico caracteriza a la leucemia linfoblástica aguda (LLA)?",
+    "respuesta": "PAS positivo y mieloperoxidasa negativa."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LLA vs LMA",
+    "pregunta": "¿Qué estructura citoplasmática identifica a los blastos mieloides (LMA)?",
+    "respuesta": "Los bastones de Auer (mieloperoxidasa positivos)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LLA",
+    "pregunta": "¿Cuáles son las características citomorfológicas de los blastos linfoides?",
+    "respuesta": "Tamaño pequeño/mediano, alta relación núcleo/citoplasma, citoplasma agranular y SIN bastones de Auer."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemia aguda",
+    "pregunta": "¿Cómo se presenta la pancitopenia de la leucemia aguda clínicamente?",
+    "respuesta": "Anemia (astenia), neutropenia (infecciones) y trombocitopenia (sangrado/petequias)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LMA M3",
+    "pregunta": "¿Qué leucemia promielocítica se asocia a CID y a la translocación t(15;17)?",
+    "respuesta": "La leucemia promielocítica aguda (LMA-M3, PML-RARA); se trata con ácido transretinoico (ATRA)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LMC",
+    "pregunta": "¿Qué alteración citogenética define la leucemia mieloide crónica?",
+    "respuesta": "El cromosoma Philadelphia, translocación t(9;22) que genera el gen BCR-ABL."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LMC",
+    "pregunta": "Fumador con leucocitosis, toda la serie mieloide en sangre, basofilia y trombocitosis, con Ph+. ¿Diagnóstico?",
+    "respuesta": "Leucemia mieloide crónica."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LMC",
+    "pregunta": "¿Cuál es el tratamiento dirigido de la LMC?",
+    "respuesta": "Los inhibidores de tirosina quinasa (imatinib)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Síndromes mieloproliferativos",
+    "pregunta": "¿Qué mutación comparten las neoplasias mieloproliferativas Ph-negativas?",
+    "respuesta": "La mutación JAK2 V617F."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Policitemia vera",
+    "pregunta": "¿Cómo está la eritropoyetina en la policitemia vera?",
+    "respuesta": "Disminuida (poliglobulia primaria autónoma)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Mielofibrosis",
+    "pregunta": "¿Qué eritrocito anómalo es característico de la mielofibrosis primaria?",
+    "respuesta": "El dacriocito (glóbulo rojo 'en lágrima')."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Mielofibrosis",
+    "pregunta": "¿Qué se encuentra en la médula ósea en la mielofibrosis?",
+    "respuesta": "Fibrosis por fibras de colágeno y reticulina (médula inaspirable, 'seca')."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Hodgkin",
+    "pregunta": "¿Qué célula es diagnóstica del linfoma de Hodgkin?",
+    "respuesta": "La célula de Reed-Sternberg."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Hodgkin",
+    "pregunta": "¿Qué marcadores expresa la célula de Reed-Sternberg en el Hodgkin clásico?",
+    "respuesta": "CD15 positivo y CD30 positivo (CD20 negativo)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Hodgkin",
+    "pregunta": "¿De qué linfocito deriva la célula de Reed-Sternberg?",
+    "respuesta": "De un linfocito B (del centro germinal)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Hodgkin",
+    "pregunta": "¿Qué aspecto morfológico tiene la célula de Reed-Sternberg?",
+    "respuesta": "Célula grande, binucleada, con nucléolos prominentes ('ojos de lechuza')."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Hodgkin",
+    "pregunta": "¿Qué virus se asocia etiológicamente al linfoma de Hodgkin?",
+    "respuesta": "El virus de Epstein-Barr (y el HIV como factor de riesgo)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Hodgkin",
+    "pregunta": "¿Qué síntomas B acompañan al linfoma de Hodgkin?",
+    "respuesta": "Fiebre vespertina, sudoración nocturna y pérdida de peso (más prurito)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfoma Burkitt",
+    "pregunta": "¿Qué gen y patrón histológico caracterizan al linfoma de Burkitt?",
+    "respuesta": "La mutación c-MYC [t(8;14)] y el patrón histológico 'en cielo estrellado'."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Mieloma múltiple",
+    "pregunta": "¿Qué célula prolifera en el mieloma múltiple?",
+    "respuesta": "La célula plasmática (plasmocito), con paraproteína monoclonal."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Mieloma múltiple",
+    "pregunta": "¿Qué tétrada clínica (CRAB) caracteriza al mieloma?",
+    "respuesta": "hiperCalcemia, insuficiencia Renal, Anemia y lesiones óseas (Bone) líticas."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Médula ósea",
+    "pregunta": "Paciente con cáncer de próstata y anemia severa; ¿qué hallazgo del hemograma sugiere invasión medular metastásica?",
+    "respuesta": "La imagen leucoeritroblástica (precursores rojos y blancos inmaduros en sangre)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia aplásica",
+    "pregunta": "¿Qué define a la anemia aplásica?",
+    "respuesta": "Pancitopenia con médula ósea hipocelular (reemplazo graso), sin infiltración ni fibrosis."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué factores de la coagulación dependen de la vitamina K?",
+    "respuesta": "Los factores II, VII, IX y X (y proteínas C y S)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "CID",
+    "pregunta": "¿Cómo están las pruebas de coagulación en la coagulación intravascular diseminada?",
+    "respuesta": "TP y TTPK prolongados, plaquetas y fibrinógeno bajos, dímero-D elevado."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Eritropoyesis",
+    "pregunta": "¿Dónde y por qué estímulo se produce la eritropoyetina?",
+    "respuesta": "En el riñón, en respuesta a la hipoxia."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hierro",
+    "pregunta": "¿Por qué el hierro oral puede ser letal en un niño por ingesta accidental?",
+    "respuesta": "Porque la dosis terapéutica del adulto es tóxica para el niño (intoxicación por hierro)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hierro",
+    "pregunta": "¿Hasta cuándo debe prolongarse el tratamiento con hierro?",
+    "respuesta": "Más allá de corregir la hemoglobina, hasta reponer los depósitos (normalizar la ferritina)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia",
+    "pregunta": "¿Qué mecanismos compensan la disminución de la masa eritrocitaria?",
+    "respuesta": "Aumento del gasto cardíaco, redistribución del flujo y aumento del 2,3-DPG (desvía la curva de la Hb a la derecha)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia",
+    "pregunta": "¿Qué efecto tiene el aumento del 2,3-DPG sobre la hemoglobina?",
+    "respuesta": "Disminuye su afinidad por el O2, favoreciendo la entrega tisular (curva a la derecha)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Esferocitosis",
+    "pregunta": "¿Qué eritrocito y qué Coombs caracterizan a la esferocitosis hereditaria?",
+    "respuesta": "Microesferocitos con test de Coombs negativo (defecto de membrana, no autoinmune)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Talasemia",
+    "pregunta": "¿Qué hemoglobina se eleva en la beta-talasemia menor?",
+    "respuesta": "La hemoglobina A2 (HbA2)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Drepanocitosis",
+    "pregunta": "¿Qué eritrocito caracteriza a la anemia de células falciformes?",
+    "respuesta": "El drepanocito (célula falciforme), por HbS."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemograma",
+    "pregunta": "Hemograma con trombocitosis y neutrofilia con desviación a la izquierda. ¿Qué sugiere en un EPOC con esplenomegalia?",
+    "respuesta": "Un síndrome mieloproliferativo crónico (orientar a LMC si Ph+)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Reticulocitos",
+    "pregunta": "¿Por qué un reticulocito bajo en una anemia indica problema de producción?",
+    "respuesta": "Porque la médula no responde aumentando la eritropoyesis (anemia arregenerativa)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia IRC",
+    "pregunta": "¿Cuál es la causa de la anemia en la insuficiencia renal crónica?",
+    "respuesta": "El déficit de eritropoyetina (anemia normocítica normocrómica arregenerativa)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Trombocitopenia",
+    "pregunta": "¿Qué distingue una trombocitopenia central de una periférica en la médula?",
+    "respuesta": "Central: megacariocitos disminuidos; periférica (consumo/destrucción): megacariocitos normales o aumentados."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemia aguda",
+    "pregunta": "¿Qué reacción citoquímica es positiva en la leucemia mieloblástica aguda?",
+    "respuesta": "La mieloperoxidasa (MPO) positiva."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemias",
+    "pregunta": "¿Cuál es la leucemia más frecuente en niños y cuál en adultos mayores?",
+    "respuesta": "En niños la LLA; en adultos mayores la leucemia linfática crónica (LLC)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "LLC",
+    "pregunta": "¿Qué célula caracteriza el frotis de la leucemia linfática crónica?",
+    "respuesta": "Linfocitos maduros pequeños y las 'sombras de Gümprecht' (células rotas)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Poliglobulia",
+    "pregunta": "¿Cómo se diferencia poliglobulia absoluta primaria de la secundaria?",
+    "respuesta": "Por la eritropoyetina: baja en la primaria (policitemia vera), alta en la secundaria (hipoxia/tabaco)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué factor inicia la vía extrínseca de la coagulación?",
+    "respuesta": "El factor tisular (factor III) que activa al factor VII."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Trombofilia",
+    "pregunta": "Mencione una trombofilia hereditaria frecuente.",
+    "respuesta": "El factor V de Leiden (resistencia a la proteína C activada)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia hemolítica",
+    "pregunta": "Diferencie hemólisis intravascular de extravascular.",
+    "respuesta": "Intravascular: hemoglobinemia/uria, haptoglobina muy baja; extravascular: esplénica, esferocitos, hiperbilirrubinemia."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Transfusión",
+    "pregunta": "¿Qué reacción transfusional aguda media el sistema ABO?",
+    "respuesta": "La reacción hemolítica aguda por incompatibilidad (anticuerpos preformados)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Linfomas",
+    "pregunta": "¿Qué diferencia clínica orienta a Hodgkin frente a no Hodgkin?",
+    "respuesta": "El Hodgkin progresa por contigüidad ganglionar y suele ser localizado; el no Hodgkin es más diseminado/extranodal."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Médula ósea",
+    "pregunta": "¿Qué hallazgo medular corresponde a la leucemia aguda en la biopsia?",
+    "respuesta": "Infiltración por blastos superior al 20% que desplaza la hematopoyesis normal."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Mielodisplasia",
+    "pregunta": "¿Qué caracteriza al síndrome mielodisplásico?",
+    "respuesta": "Citopenias con médula displásica e hipercelular (hematopoyesis ineficaz), con riesgo de transformación a LMA."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué prueba se prolonga en el déficit aislado de factor VII?",
+    "respuesta": "El tiempo de protrombina (TP), con TTPK normal."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "PTI",
+    "pregunta": "¿Qué es la púrpura trombocitopénica inmune (PTI)?",
+    "respuesta": "Destrucción periférica de plaquetas mediada por anticuerpos, con megacariocitos medulares normales/aumentados."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia ferropénica",
+    "pregunta": "¿Cómo es el receptor soluble de transferrina en la ferropenia?",
+    "respuesta": "Elevado (refleja la avidez celular por hierro); ayuda a diferenciarla de la anemia de enfermedad crónica."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Reticulocitos",
+    "pregunta": "¿Qué refleja una fracción de reticulocitos inmaduros (IRF) aumentada?",
+    "respuesta": "Una respuesta medular regenerativa intensa (liberación precoz de reticulocitos)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemia",
+    "pregunta": "¿El cromosoma Philadelphia es exclusivo de las leucemias agudas?",
+    "respuesta": "No; es característico de la LMC y también puede aparecer en algunas LLA (peor pronóstico)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hodgkin",
+    "pregunta": "¿Qué variante de Hodgkin clásico es la más frecuente y cursa con fibrosis?",
+    "respuesta": "La esclerosis nodular."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hierro",
+    "pregunta": "¿Qué proteína es la principal de depósito del hierro?",
+    "respuesta": "La ferritina (y la hemosiderina)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hierro",
+    "pregunta": "¿Qué proteína transporta el hierro en plasma?",
+    "respuesta": "La transferrina."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anemia",
+    "pregunta": "¿Qué anemia comparte morfología (normo-normo) con la anemia de enfermedad crónica?",
+    "respuesta": "La anemia de la insuficiencia renal crónica (y la aplásica)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "¿Cuál es el antídoto de la heparina?",
+    "respuesta": "El sulfato de protamina."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Anticoagulantes",
+    "pregunta": "¿Cuál es el antídoto de la warfarina ante sangrado?",
+    "respuesta": "La vitamina K (y plasma fresco/complejo protrombínico si es grave)."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Hemostasia",
+    "pregunta": "¿Qué prueba evalúa la conversión final de fibrinógeno en fibrina?",
+    "respuesta": "El tiempo de trombina."
+  },
+  {
+    "materia": "Hematología",
+    "tema": "Leucemia aguda",
+    "pregunta": "¿Qué eritroblasto en sangre periférica indica respuesta/infiltración medular?",
+    "respuesta": "El eritroblasto policromatófilo (normoblasto), que normalmente no circula."
+  }
+]
